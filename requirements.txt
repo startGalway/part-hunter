@@ -1,0 +1,5 @@
+# part-hunter 运行依赖
+httpx>=0.28
+pyyaml>=6.0
+openpyxl>=3.1
+Pillow>=10.0

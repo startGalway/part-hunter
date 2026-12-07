@@ -1,0 +1,61 @@
+{
+  "site": "jlcfa",
+  "name": "嘉立创 FA 商城（JLCFA）",
+  "base": "https://www.jlcfa.com",
+  "exit_ip": "103.151.172.84",
+  "search": {
+    "url": "https://www.jlcfa.com/api/fa-platform/web/search-page/products",
+    "method": "POST",
+    "params": {
+      "searchKeyWord": "{kw}",
+      "frontendCategoryBizKey": "",
+      "brandIds": [],
+      "secondFrontCategoryBizKey": "",
+      "secondFrontIsCheckAll": false,
+      "serialConditionSelectVos": [],
+      "checkAll": false,
+      "pageNum": "{page}",
+      "pageSize": "{size}",
+      "priceSort": "(可选) price_asc | price_desc",
+      "inStock": "(可选) true",
+      "onlyPromotion": "(可选) true"
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/plain, */*",
+      "Accept-Encoding": "identity",
+      "Origin": "https://www.jlcfa.com",
+      "Referer": "https://www.jlcfa.com/search",
+      "X-Requested-With": "XMLHttpRequest",
+      "secretkey": "64656661756c744b65794964",
+      "X-XSRF-TOKEN": "<cookie XSRF-TOKEN；任意 /api GET 或 /api/faMall/secret/update 下发>"
+    },
+    "auth": "cookie",
+    "sign_algo": "无请求签名。仅需 header secretkey=<keyId>（默认固定值 hex(defaultKeyId)=64656661756c744b65794964）+ Spring Security CSRF 头 X-XSRF-TOKEN（取自同名 cookie）。个别接口 body 走 SM2，本检索接口不加密，响应为明文 JSON。",
+    "content_type": "application/json",
+    "pagination": "body 里 pageNum/pageSize；totalRows/totalPages 由服务端按 size 重算。实测 size=20 返回 20 条、size=100 返回 100 条、size=500 返回全部 238 条（不大于 500 无硬上限）。",
+    "rate_limit": "未见 429/412/521；全程约 55 次请求、1s 间隔无异常。acw_tc 与 XSRF-TOKEN 各 30 分钟过期。",
+    "anti_bot": [
+      "阿里云 WAF：HTML 页面 /search 返回 acw_sc__v2 JS 挑战（aliyunwaf_ 混淆脚本），/api/* 不触发",
+      "火山引擎 volc-dcdn（Server: volc-dcdn，x-request-ip 回显出口 IP）",
+      "Spring Security CSRF：必须回传 X-XSRF-TOKEN 头，否则 403 Forbidden",
+      "secretkey header 校验：缺失同样 403",
+      "br 压缩：服务端回 Content-Encoding: br，httpx 未装 brotli 时 body 为乱码二进制，需 Accept-Encoding: identity"
+    ],
+    "confidence": "verified"
+  },
+  "samples": [
+    {"keyword": "螺丝", "http": 200, "total": 83, "items": 20, "first": {"title": "十字精密电子小螺丝 碳钢/不锈钢", "sku": "ELSV-S1W", "model": "ELSV-S1W-M1.4-L3-S2.5", "price": 0.01875}},
+    {"keyword": "轴承", "http": 200, "total": 238, "items": 20, "first": {"title": "恩斯克(NSK)深沟球轴承 两侧带防尘盖型", "sku": "NSK-6000ZZ"}},
+    {"keyword": "气缸", "http": 200, "total": 191, "items": 20, "first": {"title": "亚德客(AIRTAC) 标准气缸 SC系列 拉杆式气缸", "sku": "SC32X100"}}
+  ],
+  "alt_endpoints": [
+    {"url": "GET https://www.jlcfa.com/api/fa-platform/search/querySuggestKeywordAggregate?searchKeyWord={kw}", "note": "搜索下拉聚合提示：backgroundWords、keywordLinks、searchPromptWord。实测 200，同时用于拿 XSRF-TOKEN cookie。"},
+    {"url": "GET https://www.jlcfa.com/api/fa-platform/search/queryKeyWord?searchKeyWord={kw}", "note": "热词/公告词条，实测 200 明文 JSON。"},
+    {"url": "POST https://www.jlcfa.com/api/fa-platform/search/frontend-category/search/filters", "note": "结果页属性筛选项（主体材质/种类 attrValueList），实测 200。"},
+    {"url": "POST https://www.jlcfa.com/api/fa-platform/web/category-page/products", "note": "分类页商品列表（同构，参数为分类 bizKey + pageNum/pageSize）。"},
+    {"url": "POST https://www.jlcfa.com/api/faMall/secret/update", "note": "下发 SM2 keypair（keyId/privateHexKey/publicHexKey）。偶发 500 系统异常，可跳过、用常量 keyId。"},
+    {"url": "GET https://www.jlcfa.com/api/fa-platform/recommend/queryHotRecommendProductInfo?sceneId=homepage_hot_recommend", "note": "首页热推商品，可作兜底数据源。"}
+  ],
+  "notes": "1) 必须 Accept-Encoding: identity（或 gzip），否则 volc-dcdn 回 br、httpx 未装 brotli 时 body 是二进制乱码。2) CSRF：先做一次任意 /api GET（或 POST /api/faMall/secret/update）拿 XSRF-TOKEN cookie，再在 POST 带同名 X-XSRF-TOKEN 头，否则 403。3) secretkey 是常量 64656661756c744b65794964（hex defaultKeyId），secret/update 挂了也能直接用。4) HTML 检索页 /search 有阿里云 acw_sc__v2 挑战，但 JSON API 不需要过挑战。5) 标题带 span 高亮标签需去标签；价格在 recommendSalesInfo.price，不在 item.price。"
+}

@@ -1,0 +1,306 @@
+[
+ {
+  "site": "misumi",
+  "sku": "110300239070",
+  "url": "https://www.misumi.com.cn/vona2/detail/110300239070",
+  "title": "内六角螺栓 钢制・单品销售",
+  "intro": "产品概述 （商品外观） 内六角螺栓的螺栓头部外边是圆的，中间是凹进去的六边形，而六角螺栓就是常见的螺栓头的边成六边形状。 材质：SCM435 硬度：38-43HRC（M2 ～ M20) 32-37HRC（M24) 螺纹部 JIS B 0205 2级 表面处理: 四氧化三铁保护膜（Fe 3 O 4 ） 螺栓精度 JIS B 1176 强度分类: 12.9（M2 ～ M20） 10.9（M24） 产品特点 1. 内六角螺栓运用非常广，小到五金件、电子、电气产品、机械设备产品，大到汽车、船舶、飞机大炮上都有使用。总之，内六角螺栓主要运用于电子、电器、电气、电力、化工、水利、机械设备，家具等领域。 2. 为了便于识别及防止生锈，米思米的内六角螺栓表面都有特殊发黑处理，四氧化三铁保护膜（Fe 3 O 4 ）。 3. 符合升级后的RoHS2.0 十项物质环保标准，出口无忧。 使用方法 1.螺栓：机械零件，配用螺母的圆柱形带螺纹的紧固件。由头部和螺杆（带有外螺纹的圆柱体）两部分组成的一类紧固件，需与螺母配合，用于紧固连接两个带有通孔的零件。 2.内六角螺栓常用于机械上,主要有便于紧固,拆卸,不容易滑角等优势.内六角扳手一般都是一个90°拐弯的,弯的一端长一边短，用短的一边打螺栓时,手握长的一边可以省很多的力并且能更好的紧固螺栓.长的一端有分圆头(六角圆柱类似球体)和平头，圆头可以很方便的插入螺栓",
+  "cover": "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110300239070/110300239070_20201112120732.jpg",
+  "images": [
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110300239070/110300239070_20201112120732.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110300239070/110300239070_20201112120733.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110300239070/110300239070_20201112120734.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110300239070/110300239070_20201112120735.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110100141750/110100141750_20201112120544.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110100141750/110100141750_20201112120545.jpg"
+  ],
+  "download": {
+   "url": "https://api.cn.misumi.com.cn/api/v1/cad/download?seriesCode=110300239070&partNumber=CB2-4&cadId=D1&sessionId=<GACCESSTOKENKEY>&applicationId=77f56fb2-4165-4116-b82f-e495838bb6e1&lang=CHN",
+   "type": "api",
+   "format": "DWG/STEP",
+   "size": "",
+   "requires": "login",
+   "note": "CAD 图纸/3D 模型需登录会员：GET https://api.cn.misumi.com.cn/api/v1/cad/download 需带 sessionId（= 登录 cookie GACCESSTOKENKEY 的值）；匿名返回 {status:400,errorCode:API000100,sessionId为必须输入项}，sessionId 无效返回 {status:403,errorCode:API000208,无此权限}。入参 seriesCode/partNumber/cadId 由 partNumber/search 拿 cadIdList(如 D1)，响应 dynamic3DCadList[].parameterMap 给出 cgi2dviewUrl/web2cadUrl/mexUrl + fileTypeList，cadSiteType=1 走 cadenas(partcommunity) CGI 出包，=2 走 https://mex.misumi.com.cn/sinus/api/v1/cad/download POST 返回 {path: 直链}。"
+  },
+  "extra": {
+   "brand": "米思米(MISUMI)",
+   "category": "内六角螺栓（盖螺栓）",
+   "category_code": "M3301110000",
+   "part_number": "CB2-4",
+   "part_number_count": 305,
+   "cad_ids": [
+    "D1"
+   ],
+   "cad_id_count": 1,
+   "cad_types": [
+    "2D",
+    "3D"
+   ],
+   "cad_3d_preview": true,
+   "rohs": {},
+   "status": "1",
+   "days_to_ship": [
+    0,
+    99
+   ],
+   "author": "米思米(MISUMI)",
+   "date": "",
+   "views": "",
+   "price": null,
+   "filecount": 6,
+   "catalog_pdf": {
+    "url": "https://www.misumi.com.cn/pdf/fa/2018/p1861.pdf",
+    "type": "direct",
+    "format": "PDF",
+    "requires": "free",
+    "note": "产品目录 PDF（免登录）",
+    "probe": {
+     "status": 206,
+     "content_type": "application/pdf",
+     "content_length": "1024",
+     "content_range": "bytes 0-1023/2791212",
+     "content_disposition": "",
+     "total_bytes": "2791212",
+     "size": "2.7 MB",
+     "bytes": 1024
+    },
+    "size": "2.7 MB"
+   },
+   "digital_books": [
+    {
+     "digitalBookCode": "sh2_2018_msm_fa_01",
+     "digitalBookPage": "1861",
+     "digitalBookName": "产品TOP"
+    },
+    {
+     "digitalBookCode": "sh2_2026_msm_press_01",
+     "digitalBookPage": "831",
+     "digitalBookName": "产品TOP2"
+    }
+   ],
+   "download_options": [
+    {
+     "kind": "cad",
+     "format": "DWG/STEP",
+     "url": "https://api.cn.misumi.com.cn/api/v1/cad/download?seriesCode=110300239070&partNumber=CB2-4&cadId=D1&sessionId=<GACCESSTOKENKEY>&applicationId=77f56fb2-4165-4116-b82f-e495838bb6e1&lang=CHN",
+     "requires": "login",
+     "note": "CAD 图纸/3D 模型（需登录）"
+    },
+    {
+     "kind": "catalog_pdf",
+     "format": "PDF",
+     "url": "https://www.misumi.com.cn/pdf/fa/2018/p1861.pdf",
+     "requires": "free",
+     "note": "产品目录 PDF（免登录）"
+    }
+   ],
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "1024",
+    "content_range": "bytes 0-1023/5787",
+    "content_disposition": "",
+    "total_bytes": "5787",
+    "size": "5.7 KB",
+    "bytes": 1024
+   }
+  },
+  "fetched_at": "2026-12-07T20:53:42",
+  "http": 200,
+  "keyword": "螺丝",
+  "search_total": 2831,
+  "verified": true
+ },
+ {
+  "site": "misumi",
+  "sku": "110310366929",
+  "url": "https://www.misumi.com.cn/vona2/detail/110310366929",
+  "title": "经济型 轴承 小径滚珠",
+  "intro": "产品概述 ・轻载、中·低转速、专用于中等精度旋转用途、实现了超低价格。 ・采用行业标准轴承钢材质，表面硬度高，耐磨损。 ・产品的振动等级达到Z1以上 ■选择时的注意事项 ・MISUMI高品质轴承与经济型轴承在规格上的差异[B6901ZZ(米思米品质轴承)与C-E6901ZZ(米思米经济型轴承)] 产品特点 ・位于内，外圈上的沟道，其界面半径略大于球半径呈圆弧形。主要可承受径向载荷。 ・这种轴承除开式外，还有加钢板防尘盖的轴承和加接触式橡胶密封圈轴承以及非接触式橡胶密封圈的轴承，或者在外圈外径上带有止动环的轴承。 ・带防尘盖或密封圈式的球轴承，封入了适量的优质润滑脂。深沟球轴承一般采用钢板冲压保持架，摩擦力矩小，精度等级为0级。 ■米思米经济型轴承的特点 ①为什么米思米经济型轴承要全数进行噪音和振动测试。而且坚持把产品做到“Z1”等级以上 通过对轴承噪音和振动的测试，可以发现轴承是否存在不良，轴承振动分为 Z0、Z1、Z2、Z3、Z4级别（等级越高，噪音振动越低） ②为什么米思米经济型轴承坚持要用“标准壁厚” ③为什么米思米经济型轴承坚持要用性能优异的“轴承钢”和“不锈钢”材料 ※市场流通品，系本公司从线上或线下市场随机采购的同类产品 ※实验数据系本公司检测所得，仅供参考 尺寸图 产品尺寸图 规格表 经济型零件确认的要点 内径ｄ(mm) 米思米品质产品间隙 (μm) 经济型零件间隙",
+  "cover": "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310366929/110310366929_20210310194952.jpg",
+  "images": [
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310366929/110310366929_20210310194952.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310366929/110310366929_20210310194953.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310366929/110310366929_20210310194954.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310366929/110310366929_20210310194955.jpg"
+  ],
+  "download": {
+   "url": "https://api.cn.misumi.com.cn/api/v1/cad/download?seriesCode=110310366929&partNumber=C-E602ZZ&cadId=D1&sessionId=<GACCESSTOKENKEY>&applicationId=77f56fb2-4165-4116-b82f-e495838bb6e1&lang=CHN",
+   "type": "api",
+   "format": "DWG/STEP",
+   "size": "",
+   "requires": "login",
+   "note": "CAD 图纸/3D 模型需登录会员：GET https://api.cn.misumi.com.cn/api/v1/cad/download 需带 sessionId（= 登录 cookie GACCESSTOKENKEY 的值）；匿名返回 {status:400,errorCode:API000100,sessionId为必须输入项}，sessionId 无效返回 {status:403,errorCode:API000208,无此权限}。入参 seriesCode/partNumber/cadId 由 partNumber/search 拿 cadIdList(如 D1)，响应 dynamic3DCadList[].parameterMap 给出 cgi2dviewUrl/web2cadUrl/mexUrl + fileTypeList，cadSiteType=1 走 cadenas(partcommunity) CGI 出包，=2 走 https://mex.misumi.com.cn/sinus/api/v1/cad/download POST 返回 {path: 直链}。"
+  },
+  "extra": {
+   "brand": "米思米(MISUMI)",
+   "category": "滚珠轴承",
+   "category_code": "M0802010000",
+   "part_number": "C-E602ZZ",
+   "part_number_count": 57,
+   "cad_ids": [
+    "D1",
+    "F1",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F2",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F28",
+    "F29",
+    "F3"
+   ],
+   "cad_id_count": 61,
+   "cad_types": [
+    "2D",
+    "3D"
+   ],
+   "cad_3d_preview": true,
+   "rohs": {},
+   "status": "1",
+   "days_to_ship": [
+    0,
+    31
+   ],
+   "author": "米思米(MISUMI)",
+   "date": "",
+   "views": "",
+   "price": null,
+   "filecount": 4,
+   "digital_books": [],
+   "download_options": [
+    {
+     "kind": "cad",
+     "format": "DWG/STEP",
+     "url": "https://api.cn.misumi.com.cn/api/v1/cad/download?seriesCode=110310366929&partNumber=C-E602ZZ&cadId=D1&sessionId=<GACCESSTOKENKEY>&applicationId=77f56fb2-4165-4116-b82f-e495838bb6e1&lang=CHN",
+     "requires": "login",
+     "note": "CAD 图纸/3D 模型（需登录）"
+    }
+   ],
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "1024",
+    "content_range": "bytes 0-1023/7916",
+    "content_disposition": "",
+    "total_bytes": "7916",
+    "size": "7.7 KB",
+    "bytes": 1024
+   }
+  },
+  "fetched_at": "2026-12-07T20:53:46",
+  "http": 200,
+  "keyword": "轴承",
+  "search_total": 1526,
+  "verified": true
+ },
+ {
+  "site": "misumi",
+  "sku": "110310295019",
+  "url": "https://www.misumi.com.cn/vona2/detail/110310295019",
+  "title": "经济型压缩弹簧 外径基准/不锈钢型/轻载型",
+  "intro": "产品概述 ♢经济型圆线螺旋弹簧采用日本进口材质通过实现国产化大幅降低成本，米思米品质管控性能优于一般弹簧，性价比更高。 ♢此款弹簧为外径基准型，以外径公差为优先进行制作，适合对于孔安装的场合，选购时请注意。 ♢不锈钢制弹簧也有磁性。敬请注意。 产品特点 米思米圆线螺旋弹簧有别于市面普通弹簧，更加精准精细化，分为内径基准型和外径基准型，外径基准型以外径公差为优先进行制作，在内径基准型以内径公差为优先进行制作。 根据安装实际情况选择合适的弹簧种类，具体内外径公差参考资料刊载内容。 *压紧长度为参考值。如果在压紧长度的极限条件下使用.则可能会导致弹簧变形或较少使用次数便已损坏。因此，请在容许位移量Fmax.(mm)范围以内使用。 要增加使用次数，建议在容许位移量Fmax.的70%以下使用。 ※实验数据系本公司检测所得，仅供参考 ※市场流通品，系本公司从线上或线下市场随机采购的同类产品 外径基准型圆线螺旋弹簧安装示意图 使用案例 孔基准定位机构 以孔基准对工件进行定位的机构。 通过锥形销消除各工件孔公差产生的偏差，可减少定位时的松动。 选择压缩弹簧以便从定位接触工件的开始移动 注意事项 使用注意事项 使用温度 SWP—A制……常温（0〜40℃） 不锈钢制……-10〜100℃ 弹簧用油回火钢丝……常温(0〜40℃） *如果在超过上述温度的条件下使用，负载值则可能会因使用条件而下降 *在室外等",
+  "cover": "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310295019/110310295019_20200521163938.jpg",
+  "images": [
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310295019/110310295019_20200521163938.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310295019/110310295019_20200521163939.jpg",
+   "https://content.misumi.com.cn/image/upload/v1/p/cn/product/series/110310295019/110310295019_20200521163940.jpg"
+  ],
+  "download": {
+   "url": "https://api.cn.misumi.com.cn/api/v1/cad/download?seriesCode=110310295019&partNumber=C-UL2-5&cadId=D1&sessionId=<GACCESSTOKENKEY>&applicationId=77f56fb2-4165-4116-b82f-e495838bb6e1&lang=CHN",
+   "type": "api",
+   "format": "STEP",
+   "size": "",
+   "requires": "login",
+   "note": "CAD 图纸/3D 模型需登录会员：GET https://api.cn.misumi.com.cn/api/v1/cad/download 需带 sessionId（= 登录 cookie GACCESSTOKENKEY 的值）；匿名返回 {status:400,errorCode:API000100,sessionId为必须输入项}，sessionId 无效返回 {status:403,errorCode:API000208,无此权限}。入参 seriesCode/partNumber/cadId 由 partNumber/search 拿 cadIdList(如 D1)，响应 dynamic3DCadList[].parameterMap 给出 cgi2dviewUrl/web2cadUrl/mexUrl + fileTypeList，cadSiteType=1 走 cadenas(partcommunity) CGI 出包，=2 走 https://mex.misumi.com.cn/sinus/api/v1/cad/download POST 返回 {path: 直链}。"
+  },
+  "extra": {
+   "brand": "米思米(MISUMI)",
+   "category": "圆线螺旋弹簧",
+   "category_code": "M1202030100",
+   "part_number": "C-UL2-5",
+   "part_number_count": 255,
+   "cad_ids": [
+    "D1",
+    "D2",
+    "F1",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F2",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F28",
+    "F29"
+   ],
+   "cad_id_count": 92,
+   "cad_types": [
+    "3D"
+   ],
+   "cad_3d_preview": true,
+   "rohs": {},
+   "status": "1",
+   "days_to_ship": [
+    0,
+    8
+   ],
+   "author": "米思米(MISUMI)",
+   "date": "",
+   "views": "",
+   "price": null,
+   "filecount": 3,
+   "digital_books": [],
+   "download_options": [
+    {
+     "kind": "cad",
+     "format": "STEP",
+     "url": "https://api.cn.misumi.com.cn/api/v1/cad/download?seriesCode=110310295019&partNumber=C-UL2-5&cadId=D1&sessionId=<GACCESSTOKENKEY>&applicationId=77f56fb2-4165-4116-b82f-e495838bb6e1&lang=CHN",
+     "requires": "login",
+     "note": "CAD 图纸/3D 模型（需登录）"
+    }
+   ],
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "1024",
+    "content_range": "bytes 0-1023/8279",
+    "content_disposition": "",
+    "total_bytes": "8279",
+    "size": "8.1 KB",
+    "bytes": 1024
+   }
+  },
+  "fetched_at": "2026-12-07T20:53:50",
+  "http": 200,
+  "keyword": "弹簧",
+  "search_total": 1335,
+  "verified": true
+ }
+]

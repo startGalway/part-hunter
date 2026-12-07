@@ -1,0 +1,124 @@
+{
+  "site": "3dwhere",
+  "name": "3DWhere 迪威模型",
+  "base": "https://www.3dwhere.com",
+  "exit_ip": "43.243.192.92",
+  "search": {
+    "url": "https://so.3dwhere.com/search.ashx?k={kw}&field=full&order=like&page={page}",
+    "method": "GET",
+    "params": {
+      "k": "{kw}",
+      "field": "full | title | info（全文/仅标题/仅说明，默认 full）",
+      "order": "like | downcount（相似度/最多下载，默认 like）",
+      "page": "{page} 从 1 开始",
+      "filetype": "可选，逗号分隔 CAD 格式：STEP,Solidworks,IGES,CATIA,UG,PROE,Inventor,Parasolid,...",
+      "downtype": "可选，free | pay",
+      "cid": "可选，分类 ClassId（见 api.3dwhere.com/public/classlist）"
+    },
+    "headers": {
+      "Referer": "https://www.3dwhere.com/search",
+      "Accept": "application/json, text/plain, */*"
+    },
+    "auth": "none",
+    "sign_algo": "无（无 sign/token/timestamp/nonce，纯 GET 查询串）",
+    "content_type": "application/json; charset=utf-8",
+    "pagination": "page 1-based，服务端固定 24 条/页；size / pagesize / pageSize / top 参数全部无效；page 越界（如 9999）自动回落到末页；返回 pagehtml 字段含服务端分页 HTML 与『前N条记录 页次x/y』",
+    "rate_limit": "实测同 IP 1.05s 间隔连续 30+ 次全部 200，无水印/无挑战；未触发限流（保守建议 ≥1s/次）",
+    "anti_bot": [
+      "无 WAF、无 acw_sc__v2 / __jsluid / TDC 类风控 cookie",
+      "无需 cookie 会话、无需 Referer（实测无 Referer 亦 200）",
+      "仅 nginx + ASP.NET 4.0（x-aspnet-version: 4.0.30319, x-aspnetwebpages-version: 3.0）",
+      "另存在 api.3dwhere.com（JWT Bearer，取自 cookie jwtToken），但检索接口不在其上，与检索无关"
+    ],
+    "confidence": "verified"
+  },
+  "response_schema": {
+    "keys": [
+      "list",
+      "totalcount",
+      "pagehtml"
+    ],
+    "item_fields": {
+      "title": "标题，内含 <span style='color:red;'>高亮</span> HTML，需去标签",
+      "info": "说明/描述，同样含高亮标签",
+      "imgurl": "预览图 URL（.avif，v1.3dwhere.com）",
+      "fcode": "模型唯一编码 → 详情页 https://www.3dwhere.com/models/{fcode}",
+      "price": "价格（0 表示免费；实测存在 100/200 付费项）",
+      "filetype": "可选 CAD 格式 HTML 片段，需从 <span class=\"label label-type\">XXX</span> 提取",
+      "id": "数值型模型 ID",
+      "downcount": "下载次数"
+    }
+  },
+  "samples": [
+    {
+      "keyword": "椅子",
+      "http": 200,
+      "total": 2945,
+      "items": 24,
+      "first": {
+        "title": "椅子",
+        "sku": "1427nel2ug52mwsh",
+        "downcount": 647,
+        "filetypes": [
+          "IGES",
+          "STEP"
+        ]
+      }
+    },
+    {
+      "keyword": "齿轮",
+      "http": 200,
+      "total": 2998,
+      "items": 24,
+      "first": {
+        "title": "齿轮",
+        "sku": "b1onbt0a0c5ht55s",
+        "downcount": 318
+      }
+    },
+    {
+      "keyword": "机械",
+      "http": 200,
+      "total": 2994,
+      "items": 24,
+      "first": {
+        "title": "机械的",
+        "sku": "4tigg86u93d302jm"
+      }
+    },
+    {
+      "keyword": "螺丝",
+      "http": 200,
+      "total": 2972,
+      "items": 24,
+      "first": {
+        "title": "螺丝",
+        "sku": "cyjdpk08n3t31vip",
+        "downcount": 89
+      }
+    }
+  ],
+  "alt_endpoints": [
+    {
+      "url": "https://so.3dwhere.com/hot.ashx?k={kw}&field=full",
+      "note": "搜索联想/热词，返回 12 条 {title,imgurl,fcode,price,filetype}，无 totalcount"
+    },
+    {
+      "url": "https://www.3dwhere.com/search?k={kw}",
+      "note": "人读检索页；结果由 JS 调 search.ashx 渲染，HTML 内无服务端结果（可作兜底但需解析 JS）"
+    },
+    {
+      "url": "https://api.3dwhere.com/public/classlist",
+      "note": "全部分类树 {ClassId,ClassName}，公开无需鉴权，用于 cid 过滤"
+    },
+    {
+      "url": "https://api.3dwhere.com/public/cadtypes",
+      "note": "支持的 CAD 格式清单 {Name,Info,Ext}，公开无需鉴权"
+    },
+    {
+      "url": "https://www.3dwhere.com/models/{fcode}",
+      "note": "模型详情页（HTML，133KB），可解析标题/下载信息"
+    }
+  ],
+  "notes": "前端 /search 页把 window.location.search 原样拼到 so.3dwhere.com/search.ashx，故所有页面参数都直接透传给检索后端。注意 list 不是商品而是 3D 模型条目；title/info/filetype 三类字段返回的是 HTML 片段需清洗；每页 24 条固定，要更多需翻页。cookies 为空，无会话依赖。页面脚本 /api/config.ashx 暴露 window.diweiApiBaseUrl=https://api.3dwhere.com。"
+}

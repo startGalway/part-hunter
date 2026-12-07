@@ -1,0 +1,356 @@
+[
+ {
+  "site": "mfcad",
+  "sku": "589827",
+  "url": "https://m.mfcad.com/tuzhi/show_589827.html",
+  "title": "锁螺丝拧螺丝",
+  "intro": "一款电动锁螺丝拧螺丝结构设计参考学习，电机锁螺丝由于螺丝孔距的关系要同时多个螺丝时，电动批就需要进行活接连接实 现，图纸详细SW格式，内含STEP/X_T格式",
+  "cover": "https://images.mfcad.com/tuzhi/2019/04/20/1555770195923.jpg@!water.jpg",
+  "images": [
+   "https://images.mfcad.com/tuzhi/2019/04/20/1555770195923.jpg@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2019/04/20/1555770195272.jpg@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2019/04/20/1555770195516.jpg@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2019/04/20/1555770194181.jpg@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2019/04/20/1555770195953.jpg@!water.jpg"
+  ],
+  "download": {
+   "url": "https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=589827",
+   "type": "page",
+   "format": "SOLIDWORKS/STEP/PARASOLID",
+   "size": "3.33MB",
+   "requires": "points",
+   "note": "需登录 + 扣 15 沐风币。下载入口 https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=589827 匿名请求 -> HTTP 302（Location: https://ck.mfcad.com/Mem/Login/index?class=1&refer=http%3A%2F%2Fwww.mfcad.com%2Ftuzhi%2Fluosiji%2F589827.html）。带登录 cookie（ck.mfcad.com 域下的登录态）后请求该入口，服务端 302 到文件服务器直链（Content-Disposition 给文件名）；移动端等价接口：https://ck.mfcad.com/tuzhi/Down/mobileDown?tuid=589827&device_type=mobile&openid=&type=2&callback=cb"
+  },
+  "extra": {
+   "page_title": "锁螺丝拧螺丝图纸下载_电子产品制造设备图纸 - 沐风网",
+   "desktop_url": "https://www.mfcad.com/tuzhi/luosiji/589827.html",
+   "author": "yw705",
+   "author_id": "709906",
+   "date": "2019-04-25 17:22",
+   "views": "8225",
+   "favorites": "30",
+   "price": "15",
+   "price_raw": "15个/沐风币",
+   "filecount": 54,
+   "software": [
+    "Solidworks",
+    "Solidworks2014"
+   ],
+   "category": "螺丝机",
+   "params": "可编辑无参数",
+   "formats": [
+    "sldasm",
+    "sldprt",
+    "step",
+    "x_t"
+   ],
+   "annex": [
+    {
+     "name": "14011501u02p01.sldprt",
+     "size": "54KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p02.sldprt",
+     "size": "71.5KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p03.sldprt",
+     "size": "71.5KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p04.sldprt",
+     "size": "55KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p05.sldprt",
+     "size": "63KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p06.sldprt",
+     "size": "53.5KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p07.sldprt",
+     "size": "68.5KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p08.sldprt",
+     "size": "53.5KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p09.sldprt",
+     "size": "55KB",
+     "ext": "sldprt"
+    },
+    {
+     "name": "14011501u02p10.sldprt",
+     "size": "52KB",
+     "ext": "sldprt"
+    }
+   ],
+   "download_gate_mobile": "https://ck.mfcad.com/tuzhi/downhigh/download/?a_k=589827",
+   "download_api": "https://ck.mfcad.com/tuzhi/Down/mobileDown?tuid=589827&device_type=mobile&openid=&type=2&callback=cb",
+   "annex_api": "https://m.mfcad.com/mannexJson?tuid=589827",
+   "user_api": "https://m.mfcad.com/getuserfortuzhi?tuid=589827",
+   "probe": {
+    "url": "https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=589827",
+    "status": 302,
+    "location": "https://ck.mfcad.com/Mem/Login/index?class=1&refer=http%3A%2F%2Fwww.mfcad.com%2Ftuzhi%2Fluosiji%2F589827.html",
+    "content_type": "text/html",
+    "content_length": "",
+    "content_disposition": ""
+   },
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "46188",
+    "content_disposition": "",
+    "bytes": 46188
+   },
+   "http": 200
+  },
+  "fetched_at": "2026-12-07T21:00:04",
+  "verified": true
+ },
+ {
+  "site": "mfcad",
+  "sku": "291846",
+  "url": "https://m.mfcad.com/tuzhi/show_291846.html",
+  "title": "注塑模具",
+  "intro": "注塑模具，注塑模具是一种生产塑胶制品的工具；也是赋予塑胶制品完整结构和精确尺寸的工具。注塑成型是批量生产某些形状复杂部件时用到的一种加工方法。",
+  "cover": "https://images.mfcad.com/tuzhi/2017/03/03/1488548542737.JPG@!water.jpg",
+  "images": [
+   "https://images.mfcad.com/tuzhi/2017/03/03/1488548542737.JPG@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2017/03/03/1488548543841.JPG@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2017/03/03/1488548544722.JPG@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2017/03/03/1488548545691.JPG@!water.jpg",
+   "https://images.mfcad.com/tuzhi/2017/03/03/1488548695936.JPG@!water.jpg"
+  ],
+  "download": {
+   "url": "https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=291846",
+   "type": "page",
+   "format": "PARASOLID",
+   "size": "21.1 MB",
+   "requires": "points",
+   "note": "需登录 + 扣 20 沐风币。下载入口 https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=291846 匿名请求 -> HTTP 302（Location: https://ck.mfcad.com/Mem/Login/index?class=1&refer=http%3A%2F%2Fwww.mfcad.com%2Ftuzhi%2Fsolidworks%2F1291%2F291846.html）。带登录 cookie（ck.mfcad.com 域下的登录态）后请求该入口，服务端 302 到文件服务器直链（Content-Disposition 给文件名）；移动端等价接口：https://ck.mfcad.com/tuzhi/Down/mobileDown?tuid=291846&device_type=mobile&openid=&type=2&callback=cb"
+  },
+  "extra": {
+   "page_title": "注塑模具 模具图纸下载_模具图纸图纸 - 沐风网",
+   "desktop_url": "https://www.mfcad.com/tuzhi/solidworks/1291/291846.html",
+   "author": "qimin",
+   "author_id": "797637",
+   "date": "2017-03-13 08:40",
+   "views": "17377",
+   "favorites": "12",
+   "price": "20",
+   "price_raw": "20个/沐风币",
+   "filecount": 10,
+   "software": [
+    "Solidworks",
+    "Solidworks2016"
+   ],
+   "category": "其他模具",
+   "params": "可编辑无参数",
+   "formats": [
+    "jpg",
+    "x_t"
+   ],
+   "annex": [
+    {
+     "name": "matrijs.x_t",
+     "size": "15.21MB",
+     "ext": "x_t"
+    },
+    {
+     "name": "render1.jpg",
+     "size": "365.05KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render2.jpg",
+     "size": "398.62KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render3.jpg",
+     "size": "219.74KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render4.jpg",
+     "size": "921.62KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render5.jpg",
+     "size": "619.92KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render6.jpg",
+     "size": "930.61KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render7.jpg",
+     "size": "829.12KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render8.jpg",
+     "size": "739.8KB",
+     "ext": "JPG"
+    },
+    {
+     "name": "render9.jpg",
+     "size": "981.17KB",
+     "ext": "JPG"
+    }
+   ],
+   "download_gate_mobile": "https://ck.mfcad.com/tuzhi/downhigh/download/?a_k=291846",
+   "download_api": "https://ck.mfcad.com/tuzhi/Down/mobileDown?tuid=291846&device_type=mobile&openid=&type=2&callback=cb",
+   "annex_api": "https://m.mfcad.com/mannexJson?tuid=291846",
+   "user_api": "https://m.mfcad.com/getuserfortuzhi?tuid=291846",
+   "probe": {
+    "url": "https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=291846",
+    "status": 302,
+    "location": "https://ck.mfcad.com/Mem/Login/index?class=1&refer=http%3A%2F%2Fwww.mfcad.com%2Ftuzhi%2Fsolidworks%2F1291%2F291846.html",
+    "content_type": "text/html",
+    "content_length": "",
+    "content_disposition": ""
+   },
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "65536",
+    "content_disposition": "",
+    "bytes": 65536
+   },
+   "http": 200
+  },
+  "fetched_at": "2026-12-07T21:06:20",
+  "verified": true
+ },
+ {
+  "site": "mfcad",
+  "sku": "644008",
+  "url": "https://m.mfcad.com/tuzhi/show_644008.html",
+  "title": "齿轮盒齿轮结构",
+  "intro": "齿轮机构是现代机械中应用最广泛的一种传动机构，它可以用来传递空间任意两轴间的运动和动力。齿与其它传动机构相比，齿轮机构的优点是:结构紧凑、工作可靠、传动平稳、效",
+  "cover": "https://images.mfcad.com/tuzhi/2019/08/13/1565661758234.png@!water.png",
+  "images": [
+   "https://images.mfcad.com/tuzhi/2019/08/13/1565661758234.png@!water.png",
+   "https://images.mfcad.com/tuzhi/2019/08/13/1565661762587.png@!water.png",
+   "https://images.mfcad.com/tuzhi/2019/08/13/1565661764662.png@!water.png",
+   "https://images.mfcad.com/tuzhi/2019/08/13/1565661766291.png@!water.png"
+  ],
+  "download": {
+   "url": "https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=644008",
+   "type": "page",
+   "format": "SOLIDWORKS/STEP",
+   "size": "1.38MB",
+   "requires": "points",
+   "note": "需登录 + 扣 65 沐风币。下载入口 https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=644008 匿名请求 -> HTTP 302（Location: https://ck.mfcad.com/Mem/Login/index?class=1&refer=http%3A%2F%2Fwww.mfcad.com%2Ftuzhi%2F663%2F644008.html）。带登录 cookie（ck.mfcad.com 域下的登录态）后请求该入口，服务端 302 到文件服务器直链（Content-Disposition 给文件名）；移动端等价接口：https://ck.mfcad.com/tuzhi/Down/mobileDown?tuid=644008&device_type=mobile&openid=&type=2&callback=cb"
+  },
+  "extra": {
+   "page_title": "齿轮盒齿轮结构图纸下载_齿轮图纸 - 沐风网",
+   "desktop_url": "https://www.mfcad.com/tuzhi/663/644008.html",
+   "author": "机械友",
+   "author_id": "1201963",
+   "date": "2019-08-15 13:41",
+   "views": "2738",
+   "favorites": "1",
+   "price": "65",
+   "price_raw": "65个/沐风币",
+   "filecount": 9,
+   "software": [
+    "Solidworks",
+    "Solidworks2018"
+   ],
+   "category": "齿轮/齿条",
+   "params": "可编辑含参数",
+   "formats": [
+    "sldasm",
+    "sldprt",
+    "step"
+   ],
+   "annex": [
+    {
+     "name": "1.sldprt",
+     "size": "172.8KB",
+     "ext": "SLDPRT"
+    },
+    {
+     "name": "2.sldprt",
+     "size": "160.4KB",
+     "ext": "SLDPRT"
+    },
+    {
+     "name": "3.sldprt",
+     "size": "188.29KB",
+     "ext": "SLDPRT"
+    },
+    {
+     "name": "4.sldprt",
+     "size": "167.04KB",
+     "ext": "SLDPRT"
+    },
+    {
+     "name": "5.sldprt",
+     "size": "136.97KB",
+     "ext": "SLDPRT"
+    },
+    {
+     "name": "6.sldprt",
+     "size": "102.42KB",
+     "ext": "SLDPRT"
+    },
+    {
+     "name": "7.sldprt",
+     "size": "144.98KB",
+     "ext": "SLDPRT"
+    },
+    {
+     "name": "装配体2.sldasm",
+     "size": "271.83KB",
+     "ext": "SLDASM"
+    },
+    {
+     "name": "齿轮结构.step",
+     "size": "948.04KB",
+     "ext": "STEP"
+    }
+   ],
+   "download_gate_mobile": "https://ck.mfcad.com/tuzhi/downhigh/download/?a_k=644008",
+   "download_api": "https://ck.mfcad.com/tuzhi/Down/mobileDown?tuid=644008&device_type=mobile&openid=&type=2&callback=cb",
+   "annex_api": "https://m.mfcad.com/mannexJson?tuid=644008",
+   "user_api": "https://m.mfcad.com/getuserfortuzhi?tuid=644008",
+   "probe": {
+    "url": "https://www.mfcad.com/tuzhi/index.php?m=content&c=down&a_k=644008",
+    "status": 302,
+    "location": "https://ck.mfcad.com/Mem/Login/index?class=1&refer=http%3A%2F%2Fwww.mfcad.com%2Ftuzhi%2F663%2F644008.html",
+    "content_type": "text/html",
+    "content_length": "",
+    "content_disposition": ""
+   },
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/png",
+    "content_length": "65536",
+    "content_disposition": "",
+    "bytes": 65536
+   },
+   "http": 200
+  },
+  "fetched_at": "2026-12-07T21:03:02",
+  "verified": true
+ }
+]

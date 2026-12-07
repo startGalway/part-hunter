@@ -1,0 +1,108 @@
+{
+  "site": "lazystones",
+  "name": "懒石网（lazystones.com，机械图纸/三维模型分享平台）",
+  "base": "https://www.lazystones.com",
+  "exit_ip": "43.243.192.91",
+  "search": {
+    "url": "https://www.lazystones.com/project?search={kw}&page={page}",
+    "method": "GET",
+    "params": {
+      "search": "{kw}",
+      "page": "{page}（从 1 开始，每页固定 40 条；page=1 可省略）",
+      "software": "可选筛选：SOLIDWORKS|AutoCAD|PROE|UG|CATIA|SolidEdge|Inventor|Sketchup|Parasolid|STEP|IGES",
+      "drawing_type": "可选筛选：free|original|recommend|charge|show|download",
+      "category_type": "可选筛选：mechanical_equipment|equipment_components|transportation|construction_facilities|living_and_office|power_meter|digital_appliances|military_equipment|sports_entertainment|creative_design|dress_up|man_and_nature"
+    },
+    "headers": {
+      "User-Agent": "任意现代浏览器 UA（netkit 内置 Chrome/131）",
+      "Referer": "https://www.lazystones.com/",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "auth": "none",
+    "sign_algo": "无。无 sign/token/时间戳签名；页面 JS 的 commonHeader={token:getCookie('token')} 对匿名检索为空串即可。crypto.js 中的 DES(3DES/MD5 key) 仅用于登录等业务字段，与检索无关",
+    "content_type": "text/html; charset=utf-8（服务端渲染结果页，需 HTML 解析，非 JSON）",
+    "pagination": "page/size → 实为 page 单项分页，服务端固定 40 条/页；size 参数不存在（传 size=20/40/100 均返回 HTTP 400）。页码越界（如 page=999）返回 HTTP 404。total 由页面内被注释的模板 <span>共N份图纸</span> 保留，可正则取出；站内 total 上限 10000",
+    "rate_limit": "未观测到限流/验证码（约 45 次匿名请求全程 200）；但站点响应慢且不稳定，单请求 0.2s~47s，偶发 ReadTimeout，必须 45s 超时 + 重试。建议 ≥1.2s 节流",
+    "anti_bot": [
+      "无 WAF 挑战（响应头仅 nginx，无 acw_sc__v2/__jsluid/TDC）",
+      "无 Cookie 下发（首页与结果页均不 Set-Cookie）",
+      "页面级风控：/api/* 匿名访问统一 401，属于登录墙而非反爬",
+      "曝光计数接口 api/project/deductExposure（浏览埋点，可忽略）"
+    ],
+    "confidence": "verified"
+  },
+  "samples": [
+    {
+      "keyword": "螺丝",
+      "http": 200,
+      "total": 9184,
+      "items": 40
+    },
+    {
+      "keyword": "椅子",
+      "http": 200,
+      "total": 3393,
+      "items": 40
+    },
+    {
+      "keyword": "椅子",
+      "page": 2,
+      "http": 200,
+      "total": 3393,
+      "items": 40
+    },
+    {
+      "keyword": "机械",
+      "http": 200,
+      "total": 10000,
+      "items": 40
+    },
+    {
+      "keyword": "轴承座",
+      "http": 200,
+      "total": 3607,
+      "items": 40
+    },
+    {
+      "keyword": "螺丝 螺母",
+      "http": 200,
+      "total": 10000,
+      "items": 40
+    },
+    {
+      "keyword": "螺丝 + software=STEP",
+      "http": 200,
+      "total": 3620,
+      "items": 40
+    },
+    {
+      "keyword": "zzqxnonexistkeyword",
+      "http": 200,
+      "total": 0,
+      "items": 0
+    }
+  ],
+  "alt_endpoints": [
+    {
+      "url": "https://www.lazystones.com/engineer?search={kw}",
+      "note": "首页「工程师」Tab 的检索目标页，检索作者/工程师，同样 SSR"
+    },
+    {
+      "url": "https://www.lazystones.com/project/{project_id}",
+      "note": "图纸详情页（SSR），可拿完整字段：标题/软件/上传时间/金币价/下载量/作者"
+    },
+    {
+      "url": "https://www.lazystones.com/api/search/image | /api/search/getProgress | /api/search/getResult",
+      "note": "AI 以图搜图接口（/search 页面），需 multipart 上传图片，是图搜而非关键词，未启用"
+    },
+    {
+      "url": "https://www.lazystones.com/sitemap.xml",
+      "note": "站点地图，可做全量 ID 兜底"
+    },
+    {
+      "url": "https://www.lazystones.com/api/project/getList?search={kw}&page=1",
+      "note": "JSON 版检索控制器确实存在，但匿名 401（请登录后操作）→ 登录墙，未使用"
+    }
+  ],
+  "notes": "1) 本站没有公开的关键词 JSON API：搜索框直接跳 /project?search=kw，「滚动加载更多」只是 ajax 拉下一页 HTML 注入，不是 JSON。2) /api/project/{getList|list|index} 路由存在但被登录中间件挡成 401（不存在的方法才 404），因此只能走 SSR HTML 解析。3) size 参数会直接 400，别传。4) 中文无结果关键词有时会退化成全站列表并显示 total=10000（实测 'zzzqqqxx不存在的关键词'），纯 ASCII 无结果关键词正常返回 total=0，做二次校验时需用标题是否包含关键词判定。5) 站点极慢且偶发 45s 读超时，必须给足 timeout 并重试。"
+}

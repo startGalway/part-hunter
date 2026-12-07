@@ -1,0 +1,109 @@
+{
+  "site": "mfcad",
+  "name": "沐风网（mfcad.com，CAD 图纸/模型下载站）",
+  "base": "https://m.mfcad.com",
+  "exit_ip": "103.151.172.31",
+  "search": {
+    "url": "https://m.mfcad.com/search/?keyword={kw}&page={page}",
+    "method": "GET",
+    "params": {
+      "keyword": "{kw}",
+      "page": "{page} (1-based)"
+    },
+    "headers": {
+      "Referer": "https://m.mfcad.com/",
+      "User-Agent": "浏览器 UA（netkit 内置 Chrome/131，勿改）",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "auth": "none",
+    "sign_algo": "无签名、无 token、无时间戳、无 nonce",
+    "content_type": "text/html; charset=UTF-8（服务端渲染 HTML，非 JSON）",
+    "pagination": "page 从 1 开始；服务端固定每页 40 条（size/limit/json 参数均被忽略）；总页数 = ceil(#total/40)；page 超出返回 200 空列表（无 #total）",
+    "rate_limit": "实测 1.05s 间隔连续 ~60 次请求全部 200，无 429/无封禁；站点未见显式频控头",
+    "anti_bot": [
+      "www.mfcad.com 下发阿里云盾 acw_tc cookie（普通风控 cookie，非 acw_sc__v2 挑战，无需算）",
+      "e.mfcad.com（桌面搜索新前端）Cloudflare 全站 403：根路径也 403，cf-ray HKG，换节点/HTTP2/加 Referer 均无效 → 桌面搜索线路不可用",
+      "static.mfcad.com 偶发 SSL UNEXPECTED_EOF（CDN 侧限速/抖动），需退避重试",
+      "my.mfcad.com 302 到 e.mfcad.com/tuzhi/search，同样落入 403"
+    ],
+    "confidence": "verified"
+  },
+  "samples": [
+    {
+      "keyword": "螺丝",
+      "http": 200,
+      "total": 13083,
+      "items": 40,
+      "first_title": "锁螺丝拧螺丝",
+      "first_sku": "589827",
+      "first_price": "15个/沐风币",
+      "first_software": "Solidworks2014"
+    },
+    {
+      "keyword": "模具",
+      "http": 200,
+      "total": 76520,
+      "items": 40,
+      "first_title": "注塑模具",
+      "first_sku": "—",
+      "first_price": "—"
+    },
+    {
+      "keyword": "齿轮",
+      "http": 200,
+      "total": 42136,
+      "items": 40,
+      "first_title": "齿轮盒齿轮结构",
+      "first_sku": "—",
+      "first_price": "—"
+    },
+    {
+      "keyword": "zzqqxxvvt",
+      "http": 200,
+      "total": 0,
+      "items": 0,
+      "first_title": "(无结果)",
+      "first_sku": "—",
+      "first_price": "—"
+    }
+  ],
+  "alt_endpoints": [
+    {
+      "url": "https://www.mfcad.com/tuzhi/index.php?m=search&c=index&a=key_rank",
+      "method": "GET",
+      "note": "热词榜 JSON：{\"message\":[{\"id\",\"keyword\",\"num\"}]}，无需签名；带任何查询参数会退化为 10 条空记录，必须裸调",
+      "status": "works"
+    },
+    {
+      "url": "https://m.mfcad.com/search/?keyword={kw}&page={page}",
+      "method": "GET",
+      "note": "主检索入口（移动站，服务端渲染），本方案采用",
+      "status": "works"
+    },
+    {
+      "url": "https://www.mfcad.com/tuzhi/index.php?m=content&c=xlist&tj=all",
+      "method": "GET",
+      "note": "推荐图纸分类列表（HTML，190KB），无关键词检索能力，仅可当兜底浏览",
+      "status": "works-list-only"
+    },
+    {
+      "url": "https://e.mfcad.com/tuzhi/search?keyword={kw}",
+      "method": "GET",
+      "note": "桌面搜索页（my.mfcad.com/Tuzhi/Sou/index 302 目标）；Cloudflare 403 整站封禁，同 IP 不可用",
+      "status": "blocked-cf"
+    },
+    {
+      "url": "https://e.mfcad.com/api/autocomplete",
+      "method": "GET/POST",
+      "note": "桌面站联想接口，同属 e.mfcad.com，403",
+      "status": "blocked-cf"
+    },
+    {
+      "url": "https://my.mfcad.com/Tuzhi/Sou/index?keyword={kw}",
+      "method": "GET",
+      "note": "首页搜索表单 action；302 → e.mfcad.com，间接被 CF 封",
+      "status": "302-blocked-cf"
+    }
+  ],
+  "notes": "1) 桌面搜索整条链路（my.mfcad.com → e.mfcad.com）被 Cloudflare 按出口 IP 全站 403，绑定 IP 下不可解；移动站 m.mfcad.com/search/ 未过 CF，是可用检索面。2) 搜索页是服务端渲染 HTML：#total/#page 两个 hidden input 给总数与页码，每页固定 40 条，size 无效。3) 站点字段无 price/sku 概念，用 沐风币数量 当 price、show_{id}.html 的 id 当 sku；标题内 <font color=red> 是命中词高亮，需去标签。4) page 超界返回 200 + 0 条目，不要当异常。5) static.mfcad.com 会偶发 SSL EOF，重试即可。"
+}

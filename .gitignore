@@ -1,0 +1,33 @@
+# ---- 运行环境 ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- 抓取产物（体积大、含第三方内容）----
+data/
+artifacts/
+logs/
+
+# ---- 代理凭据与本地状态（绝不入库）----
+proxy/mihomo-crawl.yaml
+proxy/nodes.json
+proxy/health.json
+proxy/assign.json
+proxy/tokens/
+proxy/*.pid
+proxy/*.log
+
+# ---- 浏览器桥实验（与 skill 无关）----
+extension/
+.dsh/
+
+# ---- 本机杂项 ----
+.DS_Store
+._*
+*.log
+*.zip
+*.xlsx
+*.csv
+recon/_*.json

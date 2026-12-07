@@ -1,0 +1,177 @@
+[
+ {
+  "site": "3dwhere",
+  "sku": "b1onbt0a0c5ht55s",
+  "url": "https://www.3dwhere.com/models/b1onbt0a0c5ht55s",
+  "title": "齿轮 Solidworks 3D模型下载",
+  "intro": "齿轮，格式 Solidworks，压缩包 4 个文件（JPG/SLDPRT），大小 837KB，累计下载 450 次，上传者 四叶草，发布于 2019-04-19",
+  "cover": "https://v1.3dwhere.com/d/files/2019-04/2j65rr6x19zxxt0f/b1onbt0a0c5ht55s_1.avif",
+  "images": [
+   "https://v1.3dwhere.com/d/files/2019-04/2j65rr6x19zxxt0f/b1onbt0a0c5ht55s_1.avif"
+  ],
+  "download": {
+   "url": null,
+   "type": "api",
+   "format": "SOLIDWORKS",
+   "size": "837KB",
+   "requires": "login",
+   "note": "免费但需登录（页面『免费,登录即可下载』，DownType=2）；调用序列：POST https://api.3dwhere.com/studio/model/down/web-ticket body={'FileCode':'<sku>'} → {'Ticket':...}；GET https://api.3dwhere.com/studio/model/down/web?FileCode=<sku>&QuoteOnly=true（Authorization: Bearer <jwtToken> + X-Download-Ticket:<Ticket>） → {'DownUrl':'https://d1.3dwhere.com/...','PaymentRequired':bool,'Points':n,'DownloadCaptchaRequired':bool,'CaptchaAppId':...,'Msg':...}；DownUrl='-1' 表示配额用尽"
+  },
+  "extra": {
+   "author": "四叶草",
+   "date": "2019-04-19T10:57:00",
+   "views": "",
+   "price": 0.0,
+   "price_vip": 0.0,
+   "filecount": 4,
+   "filenames": [
+    "1.JPG",
+    "2.JPG",
+    "3.JPG",
+    "kolo zebate.SLDPRT"
+   ],
+   "filetypes": "JPG/SOLIDWORKS",
+   "downcount": 450,
+   "favcount": 3,
+   "model_id": 25187,
+   "down_type": 2,
+   "file_size_bytes": 856630,
+   "view_url": "https://www.3dwhere.com/viewer/dw/index.html?src=https%3A%2F%2Fv1.3dwhere.com%2Fhtmlpreview.ashx%3Fp%3D%252Fd%252Ffiles%252F2019-04%252F2j65rr6x19zxxt0f%252Findex.html%26exp%3D1796649353%26sig%3D8EF48217A4C9A0ECBA43A56EB8899631ED1657CFAA7E9F3E05C9F620FF4722BF",
+   "docs": [],
+   "file_api": "https://v1.3dwhere.com/api/json/model?fcode=b1onbt0a0c5ht55s&v=e",
+   "zip_api": "https://v1.3dwhere.com/api.ashx/json/zip?fcode=b1onbt0a0c5ht55s",
+   "files_from": "zip",
+   "img_requires_referer": true,
+   "http": 200,
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/avif",
+    "content_length": "21937",
+    "content_range": "bytes 0-21936/21937",
+    "content_disposition": "",
+    "bytes": 21937
+   }
+  },
+  "fetched_at": "2026-12-07T21:01:09",
+  "verified": true,
+  "keyword": "齿轮"
+ },
+ {
+  "site": "3dwhere",
+  "sku": "1427nel2ug52mwsh",
+  "url": "https://www.3dwhere.com/models/1427nel2ug52mwsh",
+  "title": "椅子 IGES STEP 3D模型下载",
+  "intro": "椅子，格式 IGES/STEP，压缩包 8 个文件（IGS/JPEG/JPG/STEP/ZIP），大小 18MB，累计下载 688 次，上传者 四叶草，发布于 2019-04-12",
+  "cover": "https://v1.3dwhere.com/d/files/2019-04/21lwve2kgoc5wul2/1427nel2ug52mwsh_1.avif",
+  "images": [
+   "https://v1.3dwhere.com/d/files/2019-04/21lwve2kgoc5wul2/1427nel2ug52mwsh_1.avif"
+  ],
+  "download": {
+   "url": null,
+   "type": "api",
+   "format": "ZIP/STEP/IGES",
+   "size": "18MB",
+   "requires": "login",
+   "note": "免费但需登录（页面『免费,登录即可下载』，DownType=2）；调用序列：POST https://api.3dwhere.com/studio/model/down/web-ticket body={'FileCode':'<sku>'} → {'Ticket':...}；GET https://api.3dwhere.com/studio/model/down/web?FileCode=<sku>&QuoteOnly=true（Authorization: Bearer <jwtToken> + X-Download-Ticket:<Ticket>） → {'DownUrl':'https://d1.3dwhere.com/...','PaymentRequired':bool,'Points':n,'DownloadCaptchaRequired':bool,'CaptchaAppId':...,'Msg':...}；DownUrl='-1' 表示配额用尽"
+  },
+  "extra": {
+   "author": "四叶草",
+   "date": "2019-04-12T13:25:00",
+   "views": "",
+   "price": 0.0,
+   "price_vip": 0.0,
+   "filecount": 8,
+   "filenames": [
+    "chair_n.zip",
+    "chair_n1.STEP",
+    "chair_n20120102-5227-1u1piqf.jpg",
+    "chair_x_ass.IGS",
+    "untitled.29.jpg",
+    "untitled29blkNwht.jpeg",
+    "untitled29gc.jpeg",
+    "untitled29ps.jpeg"
+   ],
+   "filetypes": "ZIP/STEP/JPG/IGES",
+   "downcount": 688,
+   "favcount": 4,
+   "model_id": 22578,
+   "down_type": 2,
+   "file_size_bytes": 18950886,
+   "view_url": "https://www.3dwhere.com/viewer/dw/index.html?src=https%3A%2F%2Fv1.3dwhere.com%2Fhtmlpreview.ashx%3Fp%3D%252Fd%252Ffiles%252F2019-04%252F21lwve2kgoc5wul2%252Findex.html%26exp%3D1796649378%26sig%3DAA71C4758C3BA6BB48A1E6176CC46A8D111BFA350150C46626101BD475B5976F",
+   "docs": [],
+   "file_api": "https://v1.3dwhere.com/api/json/model?fcode=1427nel2ug52mwsh&v=e",
+   "zip_api": "https://v1.3dwhere.com/api.ashx/json/zip?fcode=1427nel2ug52mwsh",
+   "files_from": "zip",
+   "img_requires_referer": true,
+   "http": 200,
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/avif",
+    "content_length": "14673",
+    "content_range": "bytes 0-14672/14673",
+    "content_disposition": "",
+    "bytes": 14673
+   }
+  },
+  "fetched_at": "2026-12-07T21:01:33",
+  "verified": true,
+  "keyword": "椅子"
+ },
+ {
+  "site": "3dwhere",
+  "sku": "eccj6jd9jqz95yvr",
+  "url": "https://www.3dwhere.com/models/eccj6jd9jqz95yvr",
+  "title": "机械轴 Rhino 3D模型下载",
+  "intro": "茶轴，机械轴，键盘机械轴，格式 Rhino，压缩包 4 个文件（3DM/JPG），大小 9MB，累计下载 10 次，上传者 观夏 TO SUMMER，发布于 2023-10-10",
+  "cover": "https://v1.3dwhere.com/h/files/2023-10/10/336e1a24m7iq8f4k/y0lttu.avif",
+  "images": [
+   "https://v1.3dwhere.com/h/files/2023-10/10/336e1a24m7iq8f4k/y0lttu.avif"
+  ],
+  "download": {
+   "url": null,
+   "type": "api",
+   "format": "RHINO",
+   "size": "9MB",
+   "requires": "pay",
+   "note": "付费资源 ¥200（VIP ¥180），需微信支付或积分兑换；调用序列：POST https://api.3dwhere.com/studio/model/down/web-ticket body={'FileCode':'<sku>'} → {'Ticket':...}；GET https://api.3dwhere.com/studio/model/down/web?FileCode=<sku>&QuoteOnly=true（Authorization: Bearer <jwtToken> + X-Download-Ticket:<Ticket>） → {'DownUrl':'https://d1.3dwhere.com/...','PaymentRequired':bool,'Points':n,'DownloadCaptchaRequired':bool,'CaptchaAppId':...,'Msg':...}；DownUrl='-1' 表示配额用尽"
+  },
+  "extra": {
+   "author": "观夏 TO SUMMER",
+   "date": "2023-10-10T15:41:00",
+   "views": "",
+   "price": 200.0,
+   "price_vip": 180.0,
+   "filecount": 4,
+   "filenames": [
+    "Snipaste_2021-12-29_13-47-59.jpg",
+    "轴.03.jpg",
+    "轴.3dm",
+    "轴04.jpg"
+   ],
+   "filetypes": "JPG",
+   "downcount": 10,
+   "favcount": 0,
+   "model_id": 2637661,
+   "down_type": 3,
+   "file_size_bytes": 9365648,
+   "view_url": "/viewer/dw/index.html?f=https%3A%2F%2Fv1.3dwhere.com%2Fh%2Ffiles%2F2023-10%2F10%2F336e1a24m7iq8f4k&e=3dm",
+   "docs": [],
+   "file_api": "https://v1.3dwhere.com/api/json/model?fcode=eccj6jd9jqz95yvr&v=e",
+   "zip_api": "https://v1.3dwhere.com/api.ashx/json/zip?fcode=eccj6jd9jqz95yvr",
+   "files_from": "zip",
+   "img_requires_referer": true,
+   "http": 200,
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/avif",
+    "content_length": "22689",
+    "content_range": "bytes 0-22688/22689",
+    "content_disposition": "",
+    "bytes": 22689
+   }
+  },
+  "fetched_at": "2026-12-07T21:02:10",
+  "verified": true,
+  "keyword": "机械"
+ }
+]

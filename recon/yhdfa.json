@@ -1,0 +1,103 @@
+{
+  "site": "yhdfa",
+  "name": "怡合达（YHD，FA 工业零部件 B2B）",
+  "base": "https://www.yhdfa.com",
+  "exit_ip": "103.151.172.93",
+  "search": {
+    "url": "https://www.yhdfa.com/product/search/{kw}",
+    "method": "GET",
+    "params": {
+      "kw": "关键词，URL path 段，需 percent-encode（如 螺丝 -> %E8%9E%BA%E4%B8%9D）",
+      "page": "服务端 SSR 忽略；只输出第 1 页",
+      "size": "忽略；固定 20 条/页"
+    },
+    "headers": {
+      "Cookie": "acw_sc__v2=<WAF挑战值>; acw_tc=<会话票>",
+      "Accept-Encoding": "identity",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      "Referer": "https://www.yhdfa.com/"
+    },
+    "auth": "cookie",
+    "sign_algo": "SSR 检索无签名；仅需阿里云 WAF 的 acw_sc__v2 cookie（JS 挑战计算、逐站点混淆，需真浏览器执行；本目录客户端用无头 Chromium+CDP 求解后交给 netkit）",
+    "content_type": "text/html",
+    "pagination": "每页固定 20 条；SSR 只渲染第 1 页（?page=/?current=/?pageNum=/?pn= 均无效）。第 2 页起前端调加密 JSON 接口 POST /apiFAServer/faSearchFront/fa/search/front/v3/0/search/list（body AES 密文 + nonce/timestamp/signature 头），未解",
+    "rate_limit": "实测 1.05s 间隔、总计约 55 次请求未触发频控/封 IP；单页 1.2MB HTML，建议 >=1s 间隔",
+    "anti_bot": [
+      "阿里云 WAF acw_sc__v2 JS 挑战（挑战页 23682 字节，含 renderData/aliyun_waf_aa，脚本逐站点混淆）",
+      "acw_tc 风控 cookie（Max-Age 1800）",
+      "Tengine 网关",
+      "AJAX 请求体 AES 加密 + nonce/timestamp/signature 签名 + SOURCE: PC",
+      "神策 sensorsdata / ssxmod_itna 设备指纹 cookie",
+      "robots.txt 对 GPTBot/bingbot Disallow /"
+    ],
+    "confidence": "verified"
+  },
+  "samples": [
+    {
+      "keyword": "螺丝",
+      "http": 200,
+      "total": 372,
+      "items": 20,
+      "first": {"title": "装饰螺钉用垫圈/装饰螺钉", "sku": "C01C35_1", "url": "https://www.yhdfa.com/products/C01C35_1"}
+    },
+    {
+      "keyword": "轴承",
+      "http": 200,
+      "total": 452,
+      "items": 20,
+      "first": {"title": "怡合达 经济型 包胶轴承 聚氨酯/硅橡胶 圆柱型 外螺纹型", "sku": "F01F5_10", "url": "https://www.yhdfa.com/products/F01F5_10"}
+    },
+    {
+      "keyword": "联轴器",
+      "http": 200,
+      "total": 118,
+      "items": 20,
+      "first": {"title": "链杆式联轴器 法兰连接型", "sku": "F03F29_1", "url": "https://www.yhdfa.com/products/F03F29_1"}
+    },
+    {
+      "keyword": "垫圈",
+      "http": 200,
+      "total": 119,
+      "items": 20,
+      "first": {"title": "方垫圈 SUS304材质", "sku": "C02C1_1", "url": "https://www.yhdfa.com/products/C02C1_1"}
+    },
+    {
+      "keyword": "zzqqxx",
+      "http": 200,
+      "total": 0,
+      "items": 0,
+      "note": "无结果对照"
+    }
+  ],
+  "alt_endpoints": [
+    {
+      "url": "POST https://www.yhdfa.com/apiFAServer/faSearchFront/fa/search/front/v3/0/search/list",
+      "note": "前端翻页/筛选主接口，响应是明文 JSON（total/goodsList/selectBrand），但请求体是 {\"data\":\"<base64 密文>\"}，需 AES 密钥；头部 nonce/timestamp/signature 为签名。未解；是拿全量结果、价格、图片的唯一正路"
+    },
+    {
+      "url": "POST https://www.yhdfa.com/apiFAServer/faSearchFront/fa/search/front/v3/0/recommend/goods",
+      "note": "推荐商品接口，同样加密请求；响应明文，含 title/goodsCode/imageLink/brandName"
+    },
+    {
+      "url": "POST https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/goods/collect/image/all",
+      "note": "批量取商品图（goodsCode -> fileUrl）；列表页 SSR 无图片地址，图片靠它补"
+    },
+    {
+      "url": "POST https://www.yhdfa.com/apiFAServer/faSearchFront/fa/search/v1/0/productWiki/search",
+      "note": "知识库/文章检索，响应明文 total+list，请求体加密"
+    },
+    {
+      "url": "POST https://www.yhdfa.com/apiFAServer/faSearchFront/fa/search/v1/0/casesBase/search",
+      "note": "案例库检索（total=149），响应明文，请求体加密"
+    },
+    {
+      "url": "GET https://www.yhdfa.com/sitemap.xml",
+      "note": "5789 条 URL，无 WAF 挑战，可离线建库；含 /product/{分类}/{子类} 与 /product/search/{kw}"
+    },
+    {
+      "url": "GET https://www.yhdfa.com/index.php?s=/home/detail/detail/xlno/{code}",
+      "note": "老版 ThinkPHP 详情路由，sitemap 里仍有，可作详情页备用入口"
+    }
+  ],
+  "notes": "1) 站点前置阿里云 WAF：HTML/JSON 请求首访一律返回 23682 字节 acw_sc__v2 挑战页，只有 robots.txt 与 sitemap.xml 放行。2) 挑战 JS 是逐站点混淆变体，用 Node+VM 纯算出的 cookie 服务端不认（实测 3 次仍被挑战），必须真浏览器执行；客户端改用无头 Chromium+CDP 取 cookie（约 7s），数据请求仍全部走 netkit。3) 检索页是 Nuxt SSR HTML，20 条/页；分页只在加密接口里，page 参数对 SSR 无效；同一关键词两次请求排序会变（服务端有随机/千人千面），total 稳定。4) 列表页无价格、无图片（价格需登录或详情页）。5) 坑：acw_tc 在多个子域同名，必须取 www 主域那个，否则 WAF 重新挑战。"
+}

@@ -1,0 +1,299 @@
+[
+ {
+  "site": "lazystones",
+  "sku": "8476",
+  "url": "https://www.lazystones.com/project/8476",
+  "title": "螺丝",
+  "intro": "螺丝 SOLIDWORKS 2012 3D模型/工程图，属于机械设备-非标机械；提供sldprt文件，大小9.3M，模型参数可修改，免费下载。可在线预览，供设计参考。",
+  "cover": "https://html.lazystones.com/html/100077/bigpic/104323/3ebb78d1-13c5-4c2c-a3aa-fa00645b72ae%E5%8E%9F%E5%9B%BE%28%E4%B8%BB%290.jpg",
+  "images": [
+   "https://html.lazystones.com/html/100077/bigpic/104323/3ebb78d1-13c5-4c2c-a3aa-fa00645b72ae%E5%8E%9F%E5%9B%BE%28%E4%B8%BB%290.jpg",
+   "https://html.lazystones.com/html/100077/bigpic/104323/448fd9d5-18c9-465f-8e38-9f4cdb7a4172%E5%8E%9F%E5%9B%BE%28%E4%B8%8A%291.jpg",
+   "https://html.lazystones.com/html/100077/bigpic/104323/c5008625-077b-4a77-964c-46b32827dacc%E5%8E%9F%E5%9B%BE%28%E5%90%8E%294.jpg",
+   "https://html.lazystones.com/html/100077/bigpic/104323/e000e73c-6d24-46df-b056-31c4ced7438f%E5%8E%9F%E5%9B%BE%28%E5%B7%A6%292.jpg",
+   "https://html.lazystones.com/html/100077/bigpic/104323/f7d27962-7193-46d9-9444-4f042d7b5a85%E5%8E%9F%E5%9B%BE%28%E5%89%8D%293.jpg"
+  ],
+  "download": {
+   "url": null,
+   "type": "api",
+   "format": "SOLIDWORKS",
+   "size": "9.10M",
+   "requires": "login",
+   "note": "免费（0 金币）但仍需登录：页面 checkLoginAndLogin() 在点击时拦截，匿名 POST /api/project/download 返回 401 请登录后操作。取链序列：POST https://www.lazystones.com/api/project/downloadCheck {project_id:8476} → POST https://www.lazystones.com/api/project/download {project_id:8476} → data.link；带 Cookie 调用方式：detail(url, cookie='token=xxx')"
+  },
+  "extra": {
+   "project_id": "8476",
+   "author": "眼睛大的猫咪",
+   "author_url": "https://www.lazystones.com/engineer/73",
+   "date": "2020-10-11T08:10:51+08:00",
+   "views": 94,
+   "downloads": 46,
+   "collects": 1,
+   "price": 0,
+   "price_label": "免费",
+   "filecount": 2,
+   "files": [
+    {
+     "name": "Screw UNI8112_M3.5.SLDPRT",
+     "size": "8.99M",
+     "bytes": 9426698
+    },
+    {
+     "name": "螺丝.jpg",
+     "size": "108.67K",
+     "bytes": 111278
+    }
+   ],
+   "software": "SOLIDWORKS 2012",
+   "category": "机械设备 非标机械",
+   "intro_len": 83,
+   "cover_source": "og:image",
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "38117",
+    "content_disposition": "",
+    "bytes": 38117,
+    "node": "n010",
+    "exit_ip": "103.151.173.97"
+   },
+   "download_api": {
+    "check": "POST https://www.lazystones.com/api/project/downloadCheck {project_id}",
+    "link": "POST https://www.lazystones.com/api/project/download {project_id} -> data.link",
+    "anonymous": null,
+    "shape": "{\"code\":1,\"data\":{\"link\":\"https://...signed...\"}}"
+   },
+   "ld_type": "CreativeWork",
+   "verified_cover": true,
+   "http": 200,
+   "size_meta": ""
+  },
+  "fetched_at": "2026-12-07T21:12:08",
+  "verified": true,
+  "sample_keyword": "螺丝"
+ },
+ {
+  "site": "lazystones",
+  "sku": "339811",
+  "url": "https://www.lazystones.com/project/339811",
+  "title": "椅子",
+  "intro": "椅子 SOLIDWORKS 2015 3D模型/工程图，属于生活办公-家具装饰；提供sldprt,step文件，大小4.83M，模型参数可修改，免费下载。可在线预览，供设计参考。",
+  "cover": "https://html.lazystones.com/lazy/339815/image/2ebb6c5e-0304-42ad-8871-75672e11e7b0%E5%8E%9F%E5%9B%BE%28%E4%B8%BB%290.png",
+  "images": [
+   "https://html.lazystones.com/lazy/339815/image/2ebb6c5e-0304-42ad-8871-75672e11e7b0%E5%8E%9F%E5%9B%BE%28%E4%B8%BB%290.png",
+   "https://html.lazystones.com/lazy/339815/image/f18da938-8a73-410e-99b5-054d1016c95d%E5%8E%9F%E5%9B%BE%28%E4%B8%8A%291.png",
+   "https://html.lazystones.com/lazy/339815/image/9e03f4fe-9575-48d5-a54c-64a0b0bd2c79%E5%8E%9F%E5%9B%BE%28%E5%B7%A6%292.png",
+   "https://html.lazystones.com/lazy/339815/image/d36a674d-9092-44a0-9ca7-8b823609870e%E5%8E%9F%E5%9B%BE%28%E5%89%8D%293.png",
+   "https://html.lazystones.com/lazy/339815/image/e7fc5e68-3e19-4f3e-b001-432ad3510b2f%E5%8E%9F%E5%9B%BE%28%E5%90%8E%294.png"
+  ],
+  "download": {
+   "url": null,
+   "type": "api",
+   "format": "SOLIDWORKS/STEP",
+   "size": "6.76M",
+   "requires": "login",
+   "note": "免费（0 金币）但仍需登录：页面 checkLoginAndLogin() 在点击时拦截，匿名 POST /api/project/download 返回 401 请登录后操作。取链序列：POST https://www.lazystones.com/api/project/downloadCheck {project_id:339811} → POST https://www.lazystones.com/api/project/download {project_id:339811} → data.link；带 Cookie 调用方式：detail(url, cookie='token=xxx')"
+  },
+  "extra": {
+   "project_id": "339811",
+   "author": "江南烟雨",
+   "author_url": "https://www.lazystones.com/engineer/79",
+   "date": "2022-09-22T21:25:21+08:00",
+   "views": 191,
+   "downloads": 49,
+   "collects": 3,
+   "price": 0,
+   "price_label": "免费",
+   "filecount": 2,
+   "files": [
+    {
+     "name": "Chaise.SLDPRT",
+     "size": "4.01M",
+     "bytes": 4204789
+    },
+    {
+     "name": "Chaise.STEP",
+     "size": "2.75M",
+     "bytes": 2883584
+    }
+   ],
+   "software": "SOLIDWORKS 2015",
+   "category": "生活办公 家具装饰",
+   "intro_len": 89,
+   "cover_source": "og:image",
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/png",
+    "content_length": "65536",
+    "content_disposition": "",
+    "bytes": 65536,
+    "node": "n010",
+    "exit_ip": "103.151.173.97"
+   },
+   "download_api": {
+    "check": "POST https://www.lazystones.com/api/project/downloadCheck {project_id}",
+    "link": "POST https://www.lazystones.com/api/project/download {project_id} -> data.link",
+    "anonymous": null,
+    "shape": "{\"code\":1,\"data\":{\"link\":\"https://...signed...\"}}"
+   },
+   "ld_type": "CreativeWork",
+   "verified_cover": true,
+   "http": 200,
+   "size_meta": ""
+  },
+  "fetched_at": "2026-12-07T21:13:05",
+  "verified": true,
+  "sample_keyword": "椅子"
+ },
+ {
+  "site": "lazystones",
+  "sku": "279443",
+  "url": "https://www.lazystones.com/project/279443",
+  "title": "轴承座",
+  "intro": "轴承座 SOLIDWORKS 2011 3D模型/工程图，属于设备部件-传动部件；提供sldprt文件，大小540.42KB，模型参数可修改，免费下载。可在线预览，供设计参考。",
+  "cover": "https://html.lazystones.com/html/102091/bigpic/543293/00e8d091-751b-4e32-978b-44cc2df1773f%E5%8E%9F%E5%9B%BE%28%E4%B8%8A%291.png",
+  "images": [
+   "https://html.lazystones.com/html/102091/bigpic/543293/00e8d091-751b-4e32-978b-44cc2df1773f%E5%8E%9F%E5%9B%BE%28%E4%B8%8A%291.png",
+   "https://html.lazystones.com/html/102091/bigpic/543293/2492cafd-29d8-4070-9b03-cc544f29f3f4%E5%8E%9F%E5%9B%BE%28%E5%90%8E%294.png",
+   "https://html.lazystones.com/html/102091/bigpic/543293/adc67956-ff30-4376-ae33-000b1878c218%E5%8E%9F%E5%9B%BE%28%E5%89%8D%293.png",
+   "https://html.lazystones.com/html/102091/bigpic/543293/c540fe55-66c5-481d-bfaa-af1847851dd4%E5%8E%9F%E5%9B%BE%28%E5%B7%A6%292.png",
+   "https://html.lazystones.com/html/102091/bigpic/543293/d61d769a-f2f6-4506-8dbf-d1d27c25b18a%E5%8E%9F%E5%9B%BE%28%E4%B8%BB%290.png"
+  ],
+  "download": {
+   "url": null,
+   "type": "api",
+   "format": "SOLIDWORKS",
+   "size": "833.00K",
+   "requires": "login",
+   "note": "免费（0 金币）但仍需登录：页面 checkLoginAndLogin() 在点击时拦截，匿名 POST /api/project/download 返回 401 请登录后操作。取链序列：POST https://www.lazystones.com/api/project/downloadCheck {project_id:279443} → POST https://www.lazystones.com/api/project/download {project_id:279443} → data.link；带 Cookie 调用方式：detail(url, cookie='token=xxx')"
+  },
+  "extra": {
+   "project_id": "279443",
+   "author": "FJT0026",
+   "author_url": "https://www.lazystones.com/engineer/2085",
+   "date": "2022-06-05T21:57:19+08:00",
+   "views": 1220,
+   "downloads": 860,
+   "collects": 4,
+   "price": 0,
+   "price_label": "免费",
+   "filecount": 1,
+   "files": [
+    {
+     "name": "轴承座.SLDPRT",
+     "size": "833.00K",
+     "bytes": 852992
+    }
+   ],
+   "software": "SOLIDWORKS 2011",
+   "category": "设备部件 传动部件",
+   "intro_len": 88,
+   "cover_source": "og:image",
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpg",
+    "content_length": "65536",
+    "content_disposition": "",
+    "bytes": 65536,
+    "node": "n017",
+    "exit_ip": "43.243.192.91"
+   },
+   "download_api": {
+    "check": "POST https://www.lazystones.com/api/project/downloadCheck {project_id}",
+    "link": "POST https://www.lazystones.com/api/project/download {project_id} -> data.link",
+    "anonymous": null,
+    "shape": "{\"code\":1,\"data\":{\"link\":\"https://...signed...\"}}"
+   },
+   "ld_type": "CreativeWork",
+   "verified_cover": true,
+   "http": 200,
+   "size_meta": ""
+  },
+  "fetched_at": "2026-12-07T21:14:34",
+  "verified": true,
+  "sample_keyword": "轴承座"
+ },
+ {
+  "site": "lazystones",
+  "sku": "839575",
+  "url": "https://www.lazystones.com/project/839575",
+  "title": "模具",
+  "intro": "模具 Parasolid 3D模型/工程图，属于机械设备-非标机械；提供x_t文件，大小47.11M，模型参数可修改，下载需9金币。可在线预览，供设计参考。",
+  "cover": "https://html.lazystones.com/lazy/839589/image/cf72d390-4e47-43b2-8884-7c86f540bf56%E5%8E%9F%E5%9B%BE%28%E4%B8%BB%290.png",
+  "images": [
+   "https://html.lazystones.com/lazy/839589/image/cf72d390-4e47-43b2-8884-7c86f540bf56%E5%8E%9F%E5%9B%BE%28%E4%B8%BB%290.png",
+   "https://html.lazystones.com/lazy/839589/image/2ee0b203-2e1a-4762-ab1f-40a5159040b9%E5%8E%9F%E5%9B%BE%28%E4%B8%8A%291.png",
+   "https://html.lazystones.com/lazy/839589/image/cc0753ae-e9ab-4793-8251-f0decb165083%E5%8E%9F%E5%9B%BE%28%E5%B7%A6%292.png",
+   "https://html.lazystones.com/lazy/839589/image/f7da6624-0bfd-4c41-a8dc-5dbb1d90bf04%E5%8E%9F%E5%9B%BE%28%E5%89%8D%293.png",
+   "https://html.lazystones.com/lazy/839589/image/f593e2b0-364f-4ce0-9905-7de209e2d7a5%E5%8E%9F%E5%9B%BE%28%E5%90%8E%294.png"
+  ],
+  "download": {
+   "url": null,
+   "type": "api",
+   "format": "Parasolid",
+   "size": "95.60M",
+   "requires": "points",
+   "note": "需登录且消耗 9 金币（标价 9）；匿名请求 /api/project/download 返回 401 请登录后操作。取链序列：POST https://www.lazystones.com/api/project/downloadCheck {project_id:839575} → POST https://www.lazystones.com/api/project/download {project_id:839575} → data.link（OSS 签名直链，短时有效）；带 Cookie 调用方式：detail(url, cookie='token=xxx')"
+  },
+  "extra": {
+   "project_id": "839575",
+   "author": "画图扫码咨询",
+   "author_url": "https://www.lazystones.com/engineer/45595",
+   "date": "2023-12-13T16:07:23+08:00",
+   "views": 143,
+   "downloads": 4,
+   "collects": 0,
+   "price": 9,
+   "price_label": "9 金币",
+   "filecount": 4,
+   "files": [
+    {
+     "name": "001.bak",
+     "size": "0B",
+     "bytes": 0
+    },
+    {
+     "name": "001.xdw",
+     "size": "27.98M",
+     "bytes": 29339156
+    },
+    {
+     "name": "001.XTS",
+     "size": "15.91M",
+     "bytes": 16682844
+    },
+    {
+     "name": "001.x_t",
+     "size": "51.71M",
+     "bytes": 54221864
+    }
+   ],
+   "software": "Parasolid",
+   "category": "机械设备 非标机械",
+   "intro_len": 78,
+   "cover_source": "og:image",
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/png",
+    "content_length": "65536",
+    "content_disposition": "",
+    "bytes": 65536,
+    "node": "n010",
+    "exit_ip": "103.151.173.97"
+   },
+   "download_api": {
+    "check": "POST https://www.lazystones.com/api/project/downloadCheck {project_id}",
+    "link": "POST https://www.lazystones.com/api/project/download {project_id} -> data.link",
+    "anonymous": null,
+    "shape": "{\"code\":1,\"data\":{\"link\":\"https://...signed...\"}}"
+   },
+   "ld_type": "CreativeWork",
+   "verified_cover": true,
+   "http": 200,
+   "size_meta": ""
+  },
+  "fetched_at": "2026-12-07T21:15:58",
+  "verified": true,
+  "sample_keyword": "模具(金币9)"
+ }
+]

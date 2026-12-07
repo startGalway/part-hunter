@@ -1,0 +1,342 @@
+[
+ {
+  "site": "yhdfa",
+  "sku": "C01C35_1",
+  "url": "https://www.yhdfa.com/products/C01C35_1",
+  "title": "装饰螺钉用垫圈/装饰螺钉",
+  "intro": "装饰螺钉用垫圈/装饰螺钉；分类：紧固件 > 螺钉 > 装饰螺钉；品牌：怡合达；货号 C01C35_1；可选参数：代码、d、M、L；本站该商品页提供 PDF 技术图纸直接下载，3D 模型（STEP 等）需登录后取",
+  "cover": "https://image.yhdfa.com/Image/Goods/d1a0c9ac5d924c3399e9127e4a250a92_big.jpg",
+  "images": [
+   "https://image.yhdfa.com/Image/Goods/d1a0c9ac5d924c3399e9127e4a250a92_big.jpg"
+  ],
+  "download": {
+   "url": "https://image.yhdfa.com/Image/Goods/95bc0ef80ff477e106acb6a9bb5a1886.pdf",
+   "type": "direct",
+   "format": "PDF",
+   "size": "2.2 MB",
+   "requires": "free",
+   "note": "该系列全套规格尺寸图纸 PDF，免登录直链（Range 探测 206 / application/pdf / 2.2 MB）；3D 模型需登录，接口见 extra.model3d"
+  },
+  "extra": {
+   "brand": "怡合达",
+   "category": "紧固件 > 螺钉 > 装饰螺钉",
+   "date": "2025-03-21 16:12:19",
+   "views": "",
+   "price": "",
+   "author": "怡合达",
+   "filecount": 1,
+   "goods_code": "C01C35_1",
+   "draw_status": "disabled",
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "65536",
+    "content_range": "bytes 0-65535/78963",
+    "size": "77 KB",
+    "bytes": 65536
+   },
+   "pdf_probe": {
+    "status": 206,
+    "content_type": "application/pdf",
+    "content_length": "65536",
+    "content_range": "bytes 0-65535/2311537",
+    "size": "2.2 MB",
+    "bytes": 65536
+   },
+   "model3d": {
+    "likely_exists": false,
+    "endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/download",
+    "preview_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/preview",
+    "gallery_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/three/dimensional/gallery",
+    "method": "POST",
+    "body": {
+     "productCode": "C01C35_1",
+     "productModel": "C01C35_1"
+    },
+    "headers": {
+     "SOURCE": "PC",
+     "Content-Type": "application/json",
+     "Authorization": "Bearer <登录 token>",
+     "nonce/timestamp/signature": "由 a46a2df.js paramEncrypt 生成（IS_ENCRYPT=true）"
+    },
+    "requires": "login",
+    "evidence": "无 token 直接 POST 返回 {rt_code:100001, data:'认证失败!'}；同组接口明文 body 返回 400001 签名入参错误",
+    "note": "返回 {rt_code:0, data:{type:'local|online', modelUrl:'<直链>|在线预览 URL'}}，前端只在 type=local 时才给下载地址"
+   },
+   "drawing2d": {
+    "info_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/drawing/code/info",
+    "pdf_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/drawing/code/export/pdf/file",
+    "body": {
+     "productCode": "C01C35_1",
+     "productModel": "C01C35_1"
+    },
+    "requires": "login",
+    "note": "2D 图纸（选型图纸 / PDF 导出）同样走商品中心加密接口"
+   },
+   "tech_docs": [
+    {
+     "name": "材质图",
+     "url": "https://image.yhdfa.com/GOODS_INFORMATION/C01C35_1_%E6%9D%90%E8%B4%A8%E5%9B%BE.txt?Expires=1796648271&OSSAccessKeyId=LTAI5tRZWhpMKqz64UMELXvD&Signature=Ts1NmdPSZ%2F4yBwsmGySC5FvKK8w%3D",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "参数图",
+     "url": "https://image.yhdfa.com/GOODS_INFORMATION/C01C35_1_%E5%8F%82%E6%95%B0%E5%9B%BE.txt?Expires=1796648271&OSSAccessKeyId=LTAI5tRZWhpMKqz64UMELXvD&Signature=CmBFj6YbSibN5KW5LbjPMSDbLRk%3D",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    }
+   ],
+   "attr_options": [
+    "代码",
+    "d",
+    "M",
+    "L"
+   ],
+   "http": 200,
+   "html_bytes": 1019109,
+   "verified": true
+  },
+  "fetched_at": "2026-12-07T20:56:57",
+  "keyword": "螺丝",
+  "search_title": "装饰螺钉用垫圈/装饰螺钉",
+  "verified": true
+ },
+ {
+  "site": "yhdfa",
+  "sku": "F01F1_8",
+  "url": "https://www.yhdfa.com/products/F01F1_8",
+  "title": "怡合达 外螺纹轴承 单轴承",
+  "intro": "怡合达 外螺纹轴承 单轴承；分类：传动配件 > 轴承 > 球轴承；品牌：怡合达；货号 F01F1_8；可选参数：代码、D、L、密封圈；本站该商品页提供 PDF 技术图纸直接下载，3D 模型（STEP 等）需登录后取",
+  "cover": "https://image.yhdfa.com/Image/Goods/d82b209113b54bbca7d1e6614fe6f32a_big.jpg",
+  "images": [
+   "https://image.yhdfa.com/Image/Goods/d82b209113b54bbca7d1e6614fe6f32a_big.jpg",
+   "https://image.yhdfa.com/Image/Goods/aa1eb992e354411bbaf3fdd3ec852b29_big.jpg",
+   "https://image.yhdfa.com/Image/Goods/edc367f11dfb4ee9b9ad43ed156310a3_big.jpg",
+   "https://image.yhdfa.com/Image/Goods/19b24462b4e149bc90bd2656ce37e5e3_big.jpg",
+   "https://image.yhdfa.com/Image/Goods/56194b1df9484d859a928bb9fbab0b87_big.jpg"
+  ],
+  "download": {
+   "url": "https://image.yhdfa.com/Image/Goods/3b0f0d7a25bdb30ccecbcd8500161cb4.pdf",
+   "type": "direct",
+   "format": "PDF",
+   "size": "1.4 MB",
+   "requires": "free",
+   "note": "该系列全套规格尺寸图纸 PDF，免登录直链（Range 探测 206 / application/pdf / 1.4 MB）；3D 模型需登录，接口见 extra.model3d"
+  },
+  "extra": {
+   "brand": "怡合达",
+   "category": "传动配件 > 轴承 > 球轴承",
+   "date": "2023-06-12 11:25:52",
+   "views": "",
+   "price": "",
+   "author": "怡合达",
+   "filecount": 5,
+   "goods_code": "F01F1_8",
+   "draw_status": "enabled",
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "62674",
+    "content_range": "bytes 0-62673/62674",
+    "size": "61 KB",
+    "bytes": 62674
+   },
+   "pdf_probe": {
+    "status": 206,
+    "content_type": "application/pdf",
+    "content_length": "65536",
+    "content_range": "bytes 0-65535/1424053",
+    "size": "1.4 MB",
+    "bytes": 65536
+   },
+   "model3d": {
+    "likely_exists": true,
+    "endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/download",
+    "preview_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/preview",
+    "gallery_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/three/dimensional/gallery",
+    "method": "POST",
+    "body": {
+     "productCode": "F01F1_8",
+     "productModel": "F01F1_8"
+    },
+    "headers": {
+     "SOURCE": "PC",
+     "Content-Type": "application/json",
+     "Authorization": "Bearer <登录 token>",
+     "nonce/timestamp/signature": "由 a46a2df.js paramEncrypt 生成（IS_ENCRYPT=true）"
+    },
+    "requires": "login",
+    "evidence": "无 token 直接 POST 返回 {rt_code:100001, data:'认证失败!'}；同组接口明文 body 返回 400001 签名入参错误",
+    "note": "返回 {rt_code:0, data:{type:'local|online', modelUrl:'<直链>|在线预览 URL'}}，前端只在 type=local 时才给下载地址"
+   },
+   "drawing2d": {
+    "info_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/drawing/code/info",
+    "pdf_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/drawing/code/export/pdf/file",
+    "body": {
+     "productCode": "F01F1_8",
+     "productModel": "F01F1_8"
+    },
+    "requires": "login",
+    "note": "2D 图纸（选型图纸 / PDF 导出）同样走商品中心加密接口"
+   },
+   "tech_docs": [
+    {
+     "name": "材质图",
+     "url": "https://image.yhdfa.com/GOODS_INFORMATION/F01F1_8_%E6%9D%90%E8%B4%A8%E5%9B%BE.txt?Expires=1796648284&OSSAccessKeyId=LTAI5tRZWhpMKqz64UMELXvD&Signature=tEvWw2trbhflHXRgLlBy9cdXFis%3D",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "参数图",
+     "url": "https://image.yhdfa.com/GOODS_INFORMATION/F01F1_8_%E5%8F%82%E6%95%B0%E5%9B%BE.txt?Expires=1796648284&OSSAccessKeyId=LTAI5tRZWhpMKqz64UMELXvD&Signature=fxrpiIslmkX8pgmMOlR8yBtTC6Y%3D",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "产品概述",
+     "url": "https://image.yhdfa.com/<p>&nbsp;</p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">外螺纹轴承又称螺栓型滚轮轴承，是将深沟球轴承+外螺纹轴集成一体的单元，核心是外圈可旋转、中心螺杆固定，<br />主打直接螺纹安装、小巧紧凑、防尘免维护，广泛运用于各类输送线、导向机构中。</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\">&nbsp;</p>",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "代码含义",
+     "url": "https://image.yhdfa.com/<p>&nbsp;</p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><strong><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">BJL01-D6-L4-2RS</span></strong></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">BJL01：怡合达内部代码，指该类型轴承</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">D6：轴承外径</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">L4：螺纹长度</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\"><span style=\"font-weight: normal;\">2RS：双</span><span style=\"font-weight: normal;\">面接触式橡胶密封，未标记默认双面钢制密封</span></span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\">&nbsp;</p>",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "产品内部结构区分和选用",
+     "url": "https://image.yhdfa.com/<p>&nbsp;</p>\n<p class=\"MsoNormal\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">3.1外形：单轴承如图3.1.1、双轴承如图3.1.2</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">双轴承再单轴承基础上增加了个轴承，载荷更高，适配接触面更宽。</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\"><img src=\"https://image.yhdfa.com/Pdf/Goods/2a9b2c612b1afc26fb4cae958474598c.png\" alt=\"\" width=\"256\" height=\"216\" />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img src=\"https://image.yhdfa.com/Pdf/Goods/9738e35b1fe2e2e0dc460ee9869f0c94.png\" alt=\"\" width=\"326\" height=\"219\" /></span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000;\">&nbsp;</p>\n<p class=\"MsoNormal\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\"><span style=\"font-weight: normal;\">3.2密封方式：</span><span style=\"font-weight: normal;\">双面钢制密封、双面接触式橡胶密封</span></span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000; mso-pagination: widow-orphan; text-align: left;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">双面钢制密封：两边附带钢制防尘盖，具有良好的防尘性能，和良好的油脂密封性。由于内圈和防尘盖没有接触，所以摩擦力矩小，而且有良好的高速性。</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000; mso-pagination: widow-orphan; text-align: left;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 14px; color: #191919;\">双面接触式橡胶密封：防尘性能最好，但密封圈和内圈接触，所以摩擦力矩会大，转速相对较低。</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000; mso-pagination: widow-orphan; text-align: left;\">&nbsp;</p>",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "产品精度",
+     "url": "https://image.yhdfa.com/<p>&nbsp;</p>\n<table style=\"border-collapse: collapse; height: 164px; width: 700px;\" border=\"0\" cellspacing=\"0\" cellpadding=\"0\">\n<tbody>\n<tr style=\"height: 22.5625px;\">\n<td class=\"et3\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 672px; height: 22.5625px;\" colspan=\"5\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">外圈容许公差</span></td>\n</tr>\n<tr style=\"height: 22.5625px;\">\n<td class=\"et3\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 242.047px; height: 22.5625px;\" colspan=\"2\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">外圈直径/mm</span></td>\n<td class=\"et4\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 45.125px;\" rowspan=\"2\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">P0/um</span></td>\n<td class=\"et4\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 45.125px;\" rowspan=\"2\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">P6/um</span></td>\n<td class=\"et5\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.516px; height: 45.125px;\" rowspan=\"2\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">宽度公差<span class=\"font2\">/um</span></span></td>\n</tr>\n<tr style=\"height: 22.5625px;\">\n<td class=\"et3\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 108.062px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">超过</span></td>\n<td class=\"et3\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 106.984px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">以下</span></td>\n</tr>\n<tr style=\"height: 22.5625px;\">\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 108.062px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">2.5</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 106.984px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">18</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-8</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-7</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.516px; height: 67.6875px;\" rowspan=\"3\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-120</span></td>\n</tr>\n<tr style=\"height: 22.5625px;\">\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 108.062px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">18</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 106.984px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">30</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-9</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-8</span></td>\n</tr>\n<tr style=\"height: 22.5625px;\">\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 108.062px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">30</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 106.984px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">50</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-11</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.5625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-9</span></td>\n</tr>\n<tr style=\"height: 22.625px;\">\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 108.062px; height: 22.625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">50</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 107px; height: 22.625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">80</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-13</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.219px; height: 22.625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-11</span></td>\n<td class=\"et6\" style=\"background-color: #b6f0f5; border: 1px solid #8a8888; text-align: center; font-size: 14px; color: #4a4a4a; padding: 0px 13px; width: 116.516px; height: 22.625px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">0/-150</span></td>\n</tr>\n</tbody>\n</table>\n<p>&nbsp;</p>",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "工作温度",
+     "url": "https://image.yhdfa.com/<p>&nbsp;</p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000; mso-pagination: widow-orphan; text-align: left;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">受润滑脂和密封材料的限制，带密封工作温度-20&deg;C到+100&deg;C，连续使用建议80℃以下；<br /><span style=\"font-weight: normal;\">双面钢制密封</span>工作温度-20&deg;C到+120&deg;C，连续使用建议100℃以下。</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000; mso-pagination: widow-orphan; text-align: left;\">&nbsp;</p>",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "安装注意事项",
+     "url": "https://image.yhdfa.com/<p>&nbsp;</p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000; mso-pagination: widow-orphan; text-align: left;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\"><span style=\"font-weight: normal;\">安装时，请用内六角板手</span><span style=\"font-weight: normal;\">固定内六角孔，将轴上的螺纹扭入螺纹孔中，注意轴与螺纹孔垂直。</span></span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-char-indent-count: 2.0000; mso-pagination: widow-orphan; text-align: left;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">在安装前和安装过程需留意避免灰尘、污染物和潮气入侵。污染物会损害轴承的运行性能和工作寿命。</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-pagination: widow-orphan; text-align: left;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\">安装时不要直接接触产品，避免汗液、水分附着轴承表面，造成锈蚀。后期使用需要定期维护保养。由于无表面处理，选用轴承钢时，轴承表面易生锈。</span></p>\n<p class=\"MsoNormal\" style=\"text-indent: 21.0000pt; mso-pagination: widow-orphan; text-align: left;\">&nbsp;</p>",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "产品问答",
+     "url": "https://image.yhdfa.com/<p class=\"MsoNormal\" style=\"line-height: 1.5; padding-left: 40px;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"line-height: 1.5; padding-left: 40px;\"><span style=\"font-size: 20px; color: #191919; font-family: 'Noto Sans SC';\"><strong>关于此产品的常见问题</strong></span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.5; padding-left: 40px;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"line-height: 1.5; padding-left: 40px;\"><span style=\"font-size: 16px;\"><strong><span style=\"font-family: 'Noto Sans SC'; text-indent: -21.25pt; color: #191919;\">1、螺纹头部凸出轴承端面属于正常现象吗？</span></strong></span></p>\n<p style=\"padding-left: 40px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 12px; color: #191919;\"><span style=\"font-weight: normal;\">螺纹头部凸出轴承端面属于正常现象</span><span style=\"letter-spacing: 0pt; text-transform: none; font-style: normal; background: #ffffff;\">，突出长度无法保证，产品请以实物为准</span><span style=\"font-weight: normal;\">。</span></span></p>\n<p style=\"padding-left: 40px;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\"><!-- [if !supportLists]--><span style=\"font-size: 16px;\"><strong><span style=\"mso-list: Ignore;\">2、</span>轴承和轴是怎么连接在一起？</strong></span></span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 12px; color: #191919;\">轴承与螺栓铆压铆接在一起。</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\"><span style=\"font-size: 16px;\"><strong><span style=\"font-family: 'Noto Sans SC'; color: #191919;\"><span style=\"mso-list: Ignore;\">3、&nbsp;</span><!--[endif]-->能否定制不一样的长度或者定制特殊工况轴承？</span></strong></span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 12px; color: #191919;\">我司接受非标定制，可定制不同尺寸、不同工况(如真空、高低温等工况)<span style=\"font-weight: normal;\">。</span></span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 14px; color: #191919;\"><!-- [if !supportLists]--><span style=\"font-size: 16px;\"><strong><span style=\"mso-list: Ignore;\">4、</span>螺纹精度是多少，能否100%过环规止规？</strong></span></span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\"><span style=\"font-family: 'Noto Sans SC'; font-weight: normal; font-size: 12px; color: #191919;\">螺纹精度为6g，标准型能100%过环规止规，经济型由于成本和工艺问题，不承诺能100%过环规止规，部分产品无法过环规止规属于正常现场，如需100%过环规止规请选用标准型。</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.25pt; text-indent: -21.25pt; padding-left: 40px;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"padding-left: 40px;\"><span style=\"font-family: 'Noto Sans SC'; font-size: 10.5pt;\">&nbsp;</span></p>",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    }
+   ],
+   "attr_options": [
+    "代码",
+    "D",
+    "L",
+    "密封圈"
+   ],
+   "http": 200,
+   "html_bytes": 1060581,
+   "verified": true
+  },
+  "fetched_at": "2026-12-07T20:57:13",
+  "keyword": "轴承",
+  "search_title": "怡合达 外螺纹轴承 单轴承",
+  "verified": true
+ },
+ {
+  "site": "yhdfa",
+  "sku": "F03F29_1",
+  "url": "https://www.yhdfa.com/products/F03F29_1",
+  "title": "链杆式联轴器 法兰连接型",
+  "intro": "链杆式联轴器 法兰连接型；分类：传动配件 > 联轴器·万向节 > 链杆式联轴器；品牌：怡合达；货号 F03F29_1；可选参数：代码、D；本站该商品页提供 PDF 技术图纸直接下载，3D 模型（STEP 等）需登录后取",
+  "cover": "https://image.yhdfa.com/Image/Goods/f2233702beac497daa4c57242ac6e791_big.jpg",
+  "images": [
+   "https://image.yhdfa.com/Image/Goods/f2233702beac497daa4c57242ac6e791_big.jpg"
+  ],
+  "download": {
+   "url": "https://image.yhdfa.com/Image/Goods/2501b24ed0d2930388ab86156b6749ae.pdf",
+   "type": "direct",
+   "format": "PDF",
+   "size": "1.0 MB",
+   "requires": "free",
+   "note": "该系列全套规格尺寸图纸 PDF，免登录直链（Range 探测 206 / application/pdf / 1.0 MB）；3D 模型需登录，接口见 extra.model3d"
+  },
+  "extra": {
+   "brand": "怡合达",
+   "category": "传动配件 > 联轴器·万向节 > 链杆式联轴器",
+   "date": "2026-05-25 15:02:42",
+   "views": "",
+   "price": "",
+   "author": "怡合达",
+   "filecount": 1,
+   "goods_code": "F03F29_1",
+   "draw_status": "disabled",
+   "cover_probe": {
+    "status": 206,
+    "content_type": "image/jpeg",
+    "content_length": "55505",
+    "content_range": "bytes 0-55504/55505",
+    "size": "54 KB",
+    "bytes": 55505
+   },
+   "pdf_probe": {
+    "status": 206,
+    "content_type": "application/pdf",
+    "content_length": "65536",
+    "content_range": "bytes 0-65535/1098424",
+    "size": "1.0 MB",
+    "bytes": 65536
+   },
+   "model3d": {
+    "likely_exists": false,
+    "endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/download",
+    "preview_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/preview",
+    "gallery_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/model/three/dimensional/gallery",
+    "method": "POST",
+    "body": {
+     "productCode": "F03F29_1",
+     "productModel": "F03F29_1"
+    },
+    "headers": {
+     "SOURCE": "PC",
+     "Content-Type": "application/json",
+     "Authorization": "Bearer <登录 token>",
+     "nonce/timestamp/signature": "由 a46a2df.js paramEncrypt 生成（IS_ENCRYPT=true）"
+    },
+    "requires": "login",
+    "evidence": "无 token 直接 POST 返回 {rt_code:100001, data:'认证失败!'}；同组接口明文 body 返回 400001 签名入参错误",
+    "note": "返回 {rt_code:0, data:{type:'local|online', modelUrl:'<直链>|在线预览 URL'}}，前端只在 type=local 时才给下载地址"
+   },
+   "drawing2d": {
+    "info_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/drawing/code/info",
+    "pdf_endpoint": "https://www.yhdfa.com/apiFAServer/faProductCenter/product/center/v3/0/drawing/code/export/pdf/file",
+    "body": {
+     "productCode": "F03F29_1",
+     "productModel": "F03F29_1"
+    },
+    "requires": "login",
+    "note": "2D 图纸（选型图纸 / PDF 导出）同样走商品中心加密接口"
+   },
+   "tech_docs": [
+    {
+     "name": "材质图",
+     "url": "https://image.yhdfa.com/GOODS_INFORMATION/F03F29_1_%E6%9D%90%E8%B4%A8%E5%9B%BE.txt?Expires=1796648297&OSSAccessKeyId=LTAI5tRZWhpMKqz64UMELXvD&Signature=heLurE50Umzv27w47RjRgOWyfeE%3D",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    },
+    {
+     "name": "参数图",
+     "url": "https://image.yhdfa.com/GOODS_INFORMATION/F03F29_1_%E5%8F%82%E6%95%B0%E5%9B%BE.txt?Expires=1796648297&OSSAccessKeyId=LTAI5tRZWhpMKqz64UMELXvD&Signature=7m3FCKUSlJpdbIoOn33p2GF0ORk%3D",
+     "note": "OSS 签名链接，Expires 约 15 分钟"
+    }
+   ],
+   "attr_options": [
+    "代码",
+    "D"
+   ],
+   "http": 200,
+   "html_bytes": 1010151,
+   "verified": true
+  },
+  "fetched_at": "2026-12-07T20:57:24",
+  "keyword": "联轴器",
+  "search_title": "链杆式联轴器 法兰连接型",
+  "verified": true
+ }
+]

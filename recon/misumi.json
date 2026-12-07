@@ -1,0 +1,101 @@
+{
+  "site": "misumi",
+  "name": "米思米（中国）",
+  "base": "https://www.misumi.com.cn",
+  "exit_ip": "103.151.172.72",
+  "search": {
+    "url": "https://apihosts.misumi.com.cn/appsearch/app_search?keyword={kw}&page={page}&pageSize={size}",
+    "method": "GET",
+    "params": {
+      "keyword": "{kw}   必填，中文/英文/型号均可（螺丝、轴承、弹簧、CBM6-20、bolt）",
+      "page": "{page}  可选，默认 1，从 1 开始",
+      "pageSize": "{size}  可选，默认 10；实测 1..100 生效，>100 回退默认 10"
+    },
+    "headers": {
+      "X-API-KEY": "rPpnr4TCGS4X75pu6MQzB6jTPxtjLj4yNSG4VYtb",
+      "Referer": "https://www.misumi.com.cn/",
+      "Origin": "https://www.misumi.com.cn",
+      "Accept": "application/json, text/plain, */*"
+    },
+    "auth": "token",
+    "sign_algo": "无签名。唯一凭证是请求头 X-API-KEY，值取自站点首页 Nuxt runtimeConfig.public.ecconfig.apikey.appSearchApiKey（正则 appSearchApiKey:\"([^\"]+)\" 即可从 https://www.misumi.com.cn/ 首页 HTML 重新挖出）。无 timestamp/nonce/md5/Cookie 依赖。",
+    "content_type": "application/json;charset=UTF-8",
+    "pagination": "page(1-based) + pageSize，pageSize 实测上限 100；>100 时服务端回退默认 10 条。返回 data.totalCount 为总数，data.seriesList 为当前页条目。",
+    "rate_limit": "实测 1.0~1.3s 间隔连发约 20 次（含 100 条/页大响应）全部 200，无 429/验证码；未探测更激进频率（遵守 ≥1s 节流）。单次 pageSize=100 响应约 250KB。",
+    "anti_bot": [
+      "主站 www.misumi.com.cn 为 Tengine + 阿里云盾：首页下发 acw_tc cookie；/vona2/* 检索页返回 acw_sc__v2 JS 挑战（50 位 hex arg1 + 混淆 VM，aliyun_waf_aa meta），脚本抓 HTML 会被挡",
+      "apihosts.misumi.com.cn 无 WAF 挑战，仅校验 X-API-KEY：缺失/错误统一 403 {\"message\":\"Forbidden\"}",
+      "同域其它 /api/v1/* 接口（partNumber/suggest、keyword/search 等）用 appSearchApiKey 或 hotword key 均 403，需要各自的 ktype key 或登录 session"
+    ],
+    "confidence": "verified"
+  },
+  "response_schema": {
+    "data.totalCount": "命中总数（int）",
+    "data.seriesList[]": "商品/系列列表；关键字段 seriesCode=SKU 码，seriesName=标题，seriesUrl=详情页，productImageList[0].url=主图（// 开头需补 https:），brandName、categoryName、RoHSFlag、minStandardDaysToShip、seriesStatus、discontinuedProductFlag",
+    "data.brandList / categoryList / daysToShipList / cadTypeList / RoHS": "聚合筛选面板（品牌/分类/交期/CAD/环保），各含 seriesCount，可作二次过滤依据",
+    "price": "响应里没有价格字段（displayStandardPriceFlag=0，价格需登录/询价）"
+  },
+  "samples": [
+    {
+      "keyword": "螺丝",
+      "http": 200,
+      "total": 2831,
+      "items": 20,
+      "first_title": "内六角螺栓 钢制・单品销售",
+      "first_sku": "110300239070"
+    },
+    {
+      "keyword": "轴承",
+      "http": 200,
+      "total": 1526,
+      "items": 20,
+      "first_title": "经济型 轴承 小径滚珠",
+      "first_sku": "110310366929"
+    },
+    {
+      "keyword": "弹簧",
+      "http": 200,
+      "total": 1335,
+      "items": 20,
+      "first_title": "经济型压缩弹簧 外径基准/不锈钢型/轻载型",
+      "first_sku": "110310295019"
+    },
+    {
+      "keyword": "CBM6-20",
+      "http": 200,
+      "total": 492,
+      "items": 5,
+      "note": "型号直搜可用，首条 经济型 T型螺母 欧标铝型材专用 / 110310153899"
+    },
+    {
+      "keyword": "bolt",
+      "http": 200,
+      "total": 2,
+      "items": 2,
+      "note": "英文关键词可命中，首条 螺纹修正工具 DOCTOR BOLT / 223006449370"
+    }
+  ],
+  "alt_endpoints": [
+    {
+      "url": "https://www.misumi.com.cn/vona2/result/?Keyword={kw}",
+      "note": "人读检索页（SSR HTML）。受阿里云 acw_sc__v2 JS 挑战保护，未带挑战 cookie 时返回 23KB 挑战页；反向该 50-hex arg1 混淆 VM 成本高，故不走 HTML 路线。"
+    },
+    {
+      "url": "https://apihosts.misumi.com.cn/api/v1/partNumber/suggest?keyword={kw}",
+      "note": "型号联想接口，实测 403（需要另一套 ktype key）。"
+    },
+    {
+      "url": "https://apihosts.misumi.com.cn/api/v1/keyword/search?keyword={kw}",
+      "note": "关键词相关接口，用 hotword/appSearch 两个 key 均 403。"
+    },
+    {
+      "url": "https://api.cn.misumi.com.cn/",
+      "note": "另一套 ec 网关，路径规则错误时返回 {\"errorList\":[{\"errorCode\":\"API000103\"}]}；本站在用的检索主接口不在此域。"
+    },
+    {
+      "url": "https://www.misumi.com.cn/sitemap1.txt",
+      "note": "全站 sitemap（robots.txt 声明），无 API 时的兜底枚举来源。"
+    }
+  ],
+  "notes": "（1）检索真接口在 apihosts.misumi.com.cn，不是 www 也不是 api.cn；X-API-KEY 缺失即 403。（2）用长连接 client 连续打同一接口偶发 'Server disconnected without sending a response'，改成每请求新建 netkit client（或重试）即稳定。（3）pageSize>100 静默回退 10 条，容易误判成接口只给 10 条。（4）价格与库存明细不在检索响应内，需登录态，故 price 字段置空。（5）来源 key 是前端明文暴露的，会随发版轮换，客户端已内置 403 时回首页重新抓 key 的逻辑。"
+}

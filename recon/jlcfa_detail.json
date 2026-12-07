@@ -1,0 +1,220 @@
+[
+  {
+    "site": "jlcfa",
+    "sku": "2061015885654",
+    "url": "https://www.jlcfa.com/serial/2061015885654",
+    "keyword": "螺丝",
+    "title": "十字精密电子小螺丝 碳钢/不锈钢",
+    "intro": "嘉立创FA提供十字精密电子小螺丝 碳钢/不锈钢系列商品，支持在线选型，自动生成产品型号，提供CAD模型、PDF规格书下载、库存查询及在线采购，适用于自动化设备、机械制造和工业装配。",
+    "cover": "http://static.jlcfa.com/Serial/E02/ELSV/389214737621123073.png!style_1212",
+    "images": [
+      "http://static.jlcfa.com/Serial/E02/ELSV/389214737621123073.png!style_1212",
+      "http://static.jlcfa.com/Serial/E02/ELSV/389214717792022530.png!style_1212",
+      "http://static.jlcfa.com/original/Serial/E04/EMLA/EMLA(3).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/E04/EMLA/EMLA(1).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/E04/EMLA/EMLA(2).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/E04/EMLA/EMLA-S1W-BL1-M12(1).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/E04/EMLA/EMLA-S1W-BL1-M12.png!style_1212",
+      "http://static.jlcfa.com/Serial/E06/EPDA/303768781213638658.jpg!style_1212",
+      "http://static.jlcfa.com/original/Serial/E06/EPDA/EPDA.jpg!style_1212",
+      "http://static.jlcfa.com/original/Serial/E06/EPDA/EPDA-S1W-B-10(1).png!style_1212"
+    ],
+    "download": {
+      "url": "http://static.jlcfa.com/Serial/E02/ELSV/610777465300418562.pdf",
+      "type": "direct",
+      "format": "PDF",
+      "size": "227.4 KB",
+      "requires": "free",
+      "note": "PDF 规格书/图档直链，免登录；HTTP 206 application/pdf 227.4 KB"
+    },
+    "extra": {
+      "serialCode": "ELSV",
+      "pdfName": "610777465300418562.pdf",
+      "brand": "嘉立创FA",
+      "attributes": {
+        "种类": "十字槽螺钉",
+        "全牙/半牙": "全牙"
+      },
+      "http": 200,
+      "source": "html",
+      "cover_probe": {
+        "status": 206,
+        "content_type": "image/webp",
+        "size": "56.4 KB"
+      },
+      "cad": {
+        "requires": "login",
+        "file_types": [
+          "sldasm",
+          "sldprt",
+          "step",
+          "stl",
+          "igs",
+          "ifc",
+          "wrl",
+          "dwg",
+          "dxf"
+        ],
+        "flow": [
+          "POST /api/faMall/threed/requestModel body={serialBizKey,serialCode,productCode,productModel,fileType} -> data.requestKey / data.tokenKey",
+          "GET  /api/faMall/threed/getStatus?requestKey=<requestKey> -> data.status / data.built_file",
+          "GET  /api/faMall/threed/modelDownload?requestKey=<requestKey>&fileType=step -> 文件流(blob)"
+        ],
+        "evidence": "页面代码 isLogin 为假时只弹登录框不下载；匿名 modelDownload 实测 HTTP 500；getStatus 匿名可用（返回 built_file / external_param）",
+        "headers": {
+          "secretkey": "<keyId>",
+          "X-XSRF-TOKEN": "<cookie XSRF-TOKEN>",
+          "Cookie": "<登录后 session cookie>"
+        }
+      }
+    },
+    "verified": true,
+    "fetched_at": "2026-12-07T21:09:49"
+  },
+  {
+    "site": "jlcfa",
+    "sku": "1240937609365",
+    "url": "https://www.jlcfa.com/item/1240937609365",
+    "keyword": "轴承",
+    "title": "恩斯克(NSK)深沟球轴承 两侧带防尘盖型",
+    "intro": "恩斯克(NSK)深沟球轴承 两侧带防尘盖型，恩斯克(NSK)出品，型号MR84T12ZZMC3-NSK，嘉立创FA商城提供恩斯克(NSK)深沟球轴承 两侧带防尘盖型在线采购服务，现货供应，支持灵活起订，快速发货。",
+    "cover": "http://static.jlcfa.com/SPU/C15/302696589241077761.png!style_1212",
+    "images": [
+      "http://static.jlcfa.com/SPU/C15/302696589241077761.png!style_1212",
+      "http://static.jlcfa.com/Serial/C15/BCT-CU-ZS/300417657290813441.png!style_1212",
+      "http://static.jlcfa.com/Serial/C15/BCT-CU-ZS/329072124547432450.png!style_1212",
+      "http://static.jlcfa.com/original/Serial/B07/BCT-CU-ZS/BCT-CU-ZS(1).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/B07/BCT-CU-ZS/BCT-CU-ZS(2).png!style_1212",
+      "http://static.jlcfa.com/Serial/B07/BCT-HRB-ZS/174336730823372801.png!style_1212",
+      "http://static.jlcfa.com/Serial/B07/BCT-HRB-ZS/174336751895556098.png!style_1212",
+      "http://static.jlcfa.com/original/Serial/B07/BCT-HRB-ZS/BCT-HRB-ZS(1).png!style_1212",
+      "http://static.jlcfa.com/Serial/B07/BCT-HRB-ZS/171500126190645250.png!style_1212",
+      "http://static.jlcfa.com/Serial/B07/BCT-HRB-ZS/171500097903390721.png!style_1212"
+    ],
+    "download": {
+      "url": null,
+      "type": "api",
+      "format": "STEP",
+      "size": "",
+      "requires": "login",
+      "note": "无 PDF 直链；3D 模型走 /api/faMall/threed/requestModel → getStatus → modelDownload，需登录会话"
+    },
+    "extra": {
+      "serialCode": "BCT-CU-ZS",
+      "pdfName": "",
+      "brand": "嘉立创FA",
+      "attributes": {},
+      "http": 200,
+      "source": "html",
+      "cover_probe": {
+        "status": 206,
+        "content_type": "image/webp",
+        "size": "87.2 KB"
+      },
+      "cad": {
+        "requires": "login",
+        "file_types": [
+          "sldasm",
+          "sldprt",
+          "step",
+          "stl",
+          "igs",
+          "ifc",
+          "wrl",
+          "dwg",
+          "dxf"
+        ],
+        "flow": [
+          "POST /api/faMall/threed/requestModel body={serialBizKey,serialCode,productCode,productModel,fileType} -> data.requestKey / data.tokenKey",
+          "GET  /api/faMall/threed/getStatus?requestKey=<requestKey> -> data.status / data.built_file",
+          "GET  /api/faMall/threed/modelDownload?requestKey=<requestKey>&fileType=step -> 文件流(blob)"
+        ],
+        "evidence": "页面代码 isLogin 为假时只弹登录框不下载；匿名 modelDownload 实测 HTTP 500；getStatus 匿名可用（返回 built_file / external_param）",
+        "headers": {
+          "secretkey": "<keyId>",
+          "X-XSRF-TOKEN": "<cookie XSRF-TOKEN>",
+          "Cookie": "<登录后 session cookie>"
+        }
+      }
+    },
+    "verified": true,
+    "fetched_at": "2026-12-07T21:09:54"
+  },
+  {
+    "site": "jlcfa",
+    "sku": "1675814070739",
+    "url": "https://www.jlcfa.com/serial/1675814070739",
+    "keyword": "气缸",
+    "title": "亚德客(AIRTAC) 标准气缸 SC系列 拉杆式气缸",
+    "intro": "嘉立创FA提供亚德客(AIRTAC) 标准气缸 SC系列 拉杆式气缸系列商品，支持在线选型，自动生成产品型号，提供CAD模型、PDF规格书下载、库存查询及在线采购，适用于自动化设备、机械制造和工业装配。",
+    "cover": "http://static.jlcfa.com/Serial/G02/SC/242532283353059329.jpg!style_1212",
+    "images": [
+      "http://static.jlcfa.com/Serial/G02/SC/242532283353059329.jpg!style_1212",
+      "http://static.jlcfa.com/Serial/G02/SC/242532304983085057.jpg!style_1212",
+      "http://static.jlcfa.com/original/Serial/G04/DMS/DMS.jpg!style_1212",
+      "http://static.jlcfa.com/original/Serial/G07/PHV/PHV(1).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/G07/PHV/PHV(2).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/G07/PHV/PHV(3).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/G07/POC/POC(1).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/G07/POC/POC(2).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/G07/POC/POC(3).png!style_1212",
+      "http://static.jlcfa.com/original/Serial/G07/POC/POC(4).png!style_1212"
+    ],
+    "download": {
+      "url": "http://static.jlcfa.com/Serial/G02/SC/580207739785261057.pdf",
+      "type": "direct",
+      "format": "PDF",
+      "size": "4.5 MB",
+      "requires": "free",
+      "note": "PDF 规格书/图档直链，免登录；HTTP 206 application/pdf 4.5 MB"
+    },
+    "extra": {
+      "serialCode": "SC",
+      "pdfName": "580207739785261057.pdf",
+      "brand": "嘉立创FA",
+      "attributes": {
+        "固定型式": "无安装附件",
+        "品牌": "亚德客(AIRTAC)",
+        "系列": "SC系列",
+        "密封件材质": "TPU",
+        "牙型代号": "PT牙",
+        "名称": "气缸",
+        "结构": "拉杆式气缸"
+      },
+      "http": 200,
+      "source": "html",
+      "cover_probe": {
+        "status": 206,
+        "content_type": "image/webp",
+        "size": "29.7 KB"
+      },
+      "cad": {
+        "requires": "login",
+        "file_types": [
+          "sldasm",
+          "sldprt",
+          "step",
+          "stl",
+          "igs",
+          "ifc",
+          "wrl",
+          "dwg",
+          "dxf"
+        ],
+        "flow": [
+          "POST /api/faMall/threed/requestModel body={serialBizKey,serialCode,productCode,productModel,fileType} -> data.requestKey / data.tokenKey",
+          "GET  /api/faMall/threed/getStatus?requestKey=<requestKey> -> data.status / data.built_file",
+          "GET  /api/faMall/threed/modelDownload?requestKey=<requestKey>&fileType=step -> 文件流(blob)"
+        ],
+        "evidence": "页面代码 isLogin 为假时只弹登录框不下载；匿名 modelDownload 实测 HTTP 500；getStatus 匿名可用（返回 built_file / external_param）",
+        "headers": {
+          "secretkey": "<keyId>",
+          "X-XSRF-TOKEN": "<cookie XSRF-TOKEN>",
+          "Cookie": "<登录后 session cookie>"
+        }
+      }
+    },
+    "verified": true,
+    "fetched_at": "2026-12-07T21:10:10"
+  }
+]
