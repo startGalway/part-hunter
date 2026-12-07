@@ -1,6 +1,10 @@
 # part-hunter — 工业件 / 3D 模型跨站检索
 
-一句话需求 → 6 个站点检索 → 读标题/简介/封面 → 打分排序 → **Excel（封面内嵌）** 给你筛。
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey)
+
+一句话需求 → 6 个站点检索（怡合达 / 嘉立创FA / 米思米 / 沐风网 / 懒石网 / 迪威）→ 读标题、简介、封面图 → 打分排序 → **Excel（封面图直接内嵌）** 给你人工筛。
 
 覆盖站点：怡合达 yhdfa、嘉立创FA jlcfa、米思米 misumi、沐风网 mfcad、懒石网 lazystones、迪威 3dwhere。
 
